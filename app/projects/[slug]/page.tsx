@@ -44,7 +44,7 @@ export async function generateMetadata({
       description: project.summary,
       images: [
         {
-          url: `/projects/${project.slug}.png`,
+          url: `/projects/${project.slug}.webp`,
           width: 1600,
           height: 900,
           alt: `${project.title} — project by Mohammed Tariq`,
@@ -56,7 +56,7 @@ export async function generateMetadata({
       card: "summary_large_image",
       title: `${project.title} | Mohammed Tariq`,
       description: project.summary,
-      images: [`/projects/${project.slug}.png`],
+      images: [`/projects/${project.slug}.webp`],
     },
   };
 }
@@ -191,12 +191,12 @@ export default async function ProjectPage({
       <section className="px-6 pb-24 lg:px-8">
         <div className="mx-auto max-w-7xl overflow-hidden rounded-3xl border border-white/10">
           <Image
-            src={`/projects/${project.slug}.png`}
+            src={`/projects/${project.slug}.webp`}
             alt={`${project.title} project visual`}
-            width={1600}
-            height={900}
+            width={1440}
+            height={1080}
             priority
-            className="aspect-[16/9] w-full object-cover"
+            className="aspect-[4/3] w-full object-contain"
           />
         </div>
       </section>

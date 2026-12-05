@@ -1,5 +1,7 @@
+import EditorialProjects from "../components/EditorialProjects";
+import ArtisticExpertise from "../components/ArtisticExpertise";
+import EditorialHero from "../components/EditorialHero";
 import Image from "next/image";
-import FeaturedProjects from "../components/FeaturedProjects";
 import { FaGithub, FaKaggle, FaLinkedinIn } from "react-icons/fa";
 import { HiOutlineEnvelope, HiOutlineDocumentText } from "react-icons/hi2";
 
@@ -136,95 +138,11 @@ export default function Home() {
         </nav>
       </header>
 
-      {/* Hero */}
-      <section
-        id="home"
-        className="relative mx-auto grid min-h-screen max-w-7xl items-center gap-12 overflow-hidden px-6 pb-16 pt-32 lg:grid-cols-[0.9fr_1.1fr] lg:gap-12 lg:px-8"
-      >
-        <div className="pointer-events-none absolute right-0 top-1/4 h-96 w-96 rounded-full bg-cyan-500/10 blur-[120px]" />
-
-        <div className="editorial-intro relative min-w-0">
-          <p className="mb-6 text-sm font-medium uppercase tracking-[0.24em] text-cyan-400">
-            Mohammed Tariq
-          </p>
-          <h1 className="text-5xl font-semibold leading-[1.01] tracking-[-0.05em] sm:text-7xl xl:text-[5.5rem]">
-            AI Solutions <em className="editorial-accent block">Developer.</em>
-          </h1>
-          <p className="mt-6 max-w-xl text-lg leading-8 text-slate-300">
-            I build AI agents that use tools, search systems that answer with sources,
-            and machine learning models that turn data into forecasts.
-          </p>
-          <div className="mt-8 flex flex-wrap gap-3">
-            <a href="#projects" className="rounded-full bg-white px-6 py-3.5 text-sm font-semibold text-black transition hover:bg-cyan-400">
-              View My Work
-            </a>
-            <a href="/Mohammed-Tariq-Resume.pdf" download className="rounded-full border border-white/25 px-6 py-3.5 text-sm font-semibold transition hover:bg-white/5">
-              Download Resume
-            </a>
-          </div>
-          <p className="mt-7 flex flex-wrap items-center gap-x-3 gap-y-1 text-sm text-slate-300">
-            <span>Aden, Yemen</span>
-            <span aria-hidden="true" className="text-cyan-400">·</span>
-            <span>Open to Remote Opportunities</span>
-          </p>
-        </div>
-
-        <div className="editorial-print relative min-w-0">
-          <Image
-            src="/artwork/information-in-motion.webp"
-            width={1260}
-            height={840}
-            sizes="(min-width: 1280px) 620px, (min-width: 1024px) 51vw, 100vw"
-            alt="An editorial collage of archive cards, ink dots and a teal prism transforming patterns into ordered paths."
-            priority
-            className="block h-auto w-full"
-          />
-        </div>
-      </section>
-
-      <FeaturedProjects />
+      <EditorialHero />
+      <EditorialProjects />
 
       {/* Expertise */}
-      <section
-        id="expertise"
-        className="scroll-mt-24 border-t border-white/5 px-6 py-28 lg:px-8 lg:py-36"
-      >
-        <div className="mx-auto max-w-7xl">
-          <p className="mb-4 text-sm font-medium uppercase tracking-[0.3em] text-cyan-400">
-            Expertise
-          </p>
-
-          <h2 className="text-4xl font-semibold tracking-[-0.03em] sm:text-5xl lg:text-6xl">
-            What I work with.
-          </h2>
-
-          <p className="mt-6 max-w-3xl text-lg leading-8 text-gray-400">
-            Building reliable AI systems across agents, retrieval, automation,
-            machine learning, and data-driven application development.
-          </p>
-
-          <div className="mt-16 grid gap-px overflow-hidden rounded-3xl border border-white/10 bg-white/10 md:grid-cols-2 lg:grid-cols-3">
-            {expertise.map((item) => (
-              <div
-                key={item.title}
-                className="group bg-[#080b12] p-8 transition hover:bg-white/[0.025] lg:p-10"
-              >
-                <span className="font-mono text-xs text-gray-400">
-                  {item.number}
-                </span>
-
-                <h3 className="mt-8 text-2xl font-semibold transition group-hover:text-cyan-400">
-                  {item.title}
-                </h3>
-
-                <p className="mt-4 leading-7 text-gray-400">
-                  {item.description}
-                </p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
+      <ArtisticExpertise items={expertise} />
 
       {/* About */}
       <section
