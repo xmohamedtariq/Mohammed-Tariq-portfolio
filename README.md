@@ -1,478 +1,339 @@
+
 <div align="center">
 
-<img src="./public/mt-icon.svg" width="88" alt="Mohammed Tariq MT Logo" />
+<img src="./public/mt-icon.svg" width="90" alt="Mohammed Tariq Logo" />
 
 # Mohammed Tariq
 
 ### AI Solutions Developer
 
-**AI Agents · RAG Systems · MCP · Intelligent Automation · Machine Learning · Data Analytics**
+**Intelligence. Creativity. Engineering.**
 
-Building intelligent AI systems that combine reasoning, retrieval, tools, memory, evaluation, safety, and measurable engineering outcomes.
+Building intelligent systems that transform complex challenges into practical, reliable, and measurable solutions.
 
-<br />
-
-[![Portfolio](https://img.shields.io/badge/Live_Portfolio-Visit-22D3EE?style=for-the-badge&logo=netlify&logoColor=white)](https://mohammed-tariq-portfolio.netlify.app/)
-[![GitHub](https://img.shields.io/badge/GitHub-xmohamedtariq-181717?style=for-the-badge&logo=github)](https://github.com/xmohamedtariq)
-[![Kaggle](https://img.shields.io/badge/Kaggle-xmohamedtariq-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://www.kaggle.com/xmohamedtariq)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Mohammed_Tariq-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohammed-tariq-3a1a0824a/)
-[![Email](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:x.mohamedtariq@gmail.com)
+`AI Agents` · `RAG` · `MCP` · `Intelligent Automation` · `Machine Learning` · `Data Analytics`
 
 <br />
 
-[![Next.js](https://img.shields.io/badge/Next.js-16-000000?style=flat-square&logo=nextdotjs&logoColor=white)](https://nextjs.org/)
+[![Portfolio](https://img.shields.io/badge/Explore_Portfolio-22D3EE?style=for-the-badge&logo=netlify&logoColor=black)](https://mohammed-tariq-portfolio.netlify.app/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)](https://github.com/xmohamedtariq)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/mohammed-tariq-3a1a0824a/)
+[![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://www.kaggle.com/xmohamedtariq)
+
+<br />
+
+[![Next.js](https://img.shields.io/badge/Next.js-16-000000?style=flat-square&logo=nextdotjs)](https://nextjs.org/)
+[![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)](https://react.dev/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
-[![Netlify](https://img.shields.io/badge/Deployment-Netlify-00C7B7?style=flat-square&logo=netlify&logoColor=white)](https://www.netlify.com/)
-[![Production Audit](https://img.shields.io/badge/Production_Vulnerabilities-0-success?style=flat-square)](#quality--engineering-standards)
+[![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=flat-square&logo=netlify&logoColor=white)](https://www.netlify.com/)
+
+<br />
+
+[**Explore My Work**](https://mohammed-tariq-portfolio.netlify.app/#projects) · [**Download Resume**](./public/Mohammed-Tariq-Resume.pdf) · [**Get in Touch**](mailto:x.mohamedtariq@gmail.com)
 
 </div>
 
 ---
 
-## Overview
+## About
 
-This repository contains my personal engineering portfolio, built to present **real AI systems and measurable technical work** rather than a generic list of tools or technologies.
+I am an AI Solutions Developer focused on designing and building intelligent systems that solve real-world problems.
 
-The portfolio focuses on systems I have designed and implemented across:
+My work brings together artificial intelligence, software development, data analytics, automation, and creative problem-solving.
 
-- autonomous AI agents;
-- Model Context Protocol integrations;
-- retrieval-augmented generation;
-- hybrid information retrieval;
-- intelligent automation;
-- machine learning;
-- predictive analytics;
-- data-driven applications;
-- AI evaluation and reliability;
-- safety and human approval;
-- bilingual web applications;
-- modern frontend engineering;
-- production deployment.
+I am particularly interested in systems that go beyond generating text — systems that can retrieve knowledge, reason over information, use tools, maintain memory, execute controlled workflows, and produce measurable outcomes.
 
-The core idea behind this portfolio is simple:
+I believe that effective AI solutions are built at the intersection of three principles:
 
-> **Show the engineering evidence behind the work.**
-
-Each featured project is presented as a structured case study covering the problem, architecture, implementation, results, challenges, lessons learned, repository, and live product where available.
+- **Intelligence** — understanding problems and reasoning toward solutions.
+- **Creativity** — exploring new possibilities and designing meaningful experiences.
+- **Engineering** — transforming ideas into reliable, tested, and deployable systems.
 
 ---
 
-# Featured Engineering Work
+## Selected Work
+
+A curated collection of applied AI, machine learning, intelligent automation, and digital product projects.
+
+Each project includes technical documentation, implementation details, architecture, measurable results, and lessons learned.
+
+| Project | Domain | Key Result |
+| :--- | :--- | :--- |
+| [AquaMind AI](#01--aquamind-ai) | Autonomous AI Agents | 572 automated tests passed |
+| [Yemen Opportunity Navigator](#02--yemen-opportunity-navigator) | Retrieval-Augmented Generation | 100% Recall@5 |
+| [Madinah Crowd Prediction](#03--madinah-crowd-prediction) | Time-Series Forecasting | 89th of 459 teams |
+| [House Price Prediction](#04--house-price-prediction) | Machine Learning | R² ≈ 0.984 |
+| [Yemen Opportunities Portal](#05--yemen-opportunities-portal) | Bilingual Digital Applications | 50 curated opportunities |
+
+---
 
 ## 01 — AquaMind AI
 
-### Autonomous AI Agent for Reverse-Osmosis Operations
+### Autonomous Intelligence for Water Operations
 
-<p align="center">
-  <img src="./public/projects/aquamind-ai.png" alt="AquaMind AI Project" width="100%" />
-</p>
+<a href="https://mohammed-tariq-portfolio.netlify.app/projects/aquamind-ai/">
+  <img src="./public/projects/aquamind-ai.webp" width="100%" alt="Editorial illustration of AquaMind AI, autonomous intelligence and reverse osmosis desalination systems" />
+</a>
 
-AquaMind AI is an autonomous engineering decision-support agent designed to investigate operational degradation in reverse-osmosis desalination systems.
+An autonomous AI agent designed to investigate operational challenges in reverse osmosis desalination systems and support controlled engineering decisions.
 
-The system combines LLM reasoning with deterministic operational controls, engineering tools, Model Context Protocol knowledge retrieval, persistent memory, permission boundaries, auditability, and task-level cost tracking.
+AquaMind AI combines model reasoning with engineering tools, knowledge retrieval, persistent memory, permission controls, evaluation, and operational safety mechanisms.
 
-### Engineering Highlights
+### Core Capabilities
 
-- Plan–Act–Reflect autonomous agent loop
-- Google Gemini integration
-- Model Context Protocol knowledge retrieval
-- persistent SQLite memory
-- human-in-the-loop permission tiers
-- controlled operational tool execution
-- task-level token and cost tracking
-- hash-chained audit logging
-- prompt-injection protection
-- deterministic termination conditions
-- reproducible success and failure traces
-- public deployment
+- Autonomous Plan–Act–Reflect reasoning.
+- Engineering knowledge retrieval through MCP.
+- Operational anomaly investigation.
+- Persistent SQLite memory.
+- Human-in-the-loop approval mechanisms.
+- Controlled tool execution.
+- Task-level cost and token tracking.
+- Hash-chained audit logging.
+- Prompt-injection protections.
+- Reproducible success and failure traces.
 
-### Verified Evidence
+### Technical Evidence
 
 | Metric | Result |
-|---|---:|
+| :--- | :--- |
 | Automated Tests | **572 / 572 Passed** |
 | Test Coverage | **100%** |
-| Successful Agent Trace | **7 Turns / 7 Tool Calls** |
-| Persistent Memory | **Verified Across Restart** |
-| MCP Client / Server | **Verified** |
-| Cost Tracking | **Verified** |
-| Audit Integrity | **Verified** |
-| Safety Enforcement | **Verified** |
+| Verified Execution Trace | **7 Turns / 7 Tool Calls** |
+| Persistent Memory | Verified across runtime restart |
+| MCP Integration | Verified |
+| Cost Tracking | Verified |
+| Audit Integrity | Verified |
 
 ### Architecture
 
 ```mermaid
 flowchart LR
-    A["Operational Data / Investigation"] --> B["Plan"]
-    B --> C["Act"]
-    C --> D["Approved Engineering Tools"]
-    C --> E["MCP Knowledge Retrieval"]
-    C --> F["Persistent Memory"]
-    D --> G["Observe"]
+    A[Investigation] --> B[Plan]
+    B --> C[Act]
+    C --> D[Approved Tools]
+    C --> E[MCP Knowledge]
+    C --> F[Memory]
+    D --> G[Observe]
     E --> G
     F --> G
-    G --> H["Reflect"]
-    H --> I{"Continue?"}
+    G --> H[Reflect]
+    H --> I{Continue?}
     I -->|Yes| B
-    I -->|No| J["Final Investigation Result"]
-    J --> K["Audit + Cost + Termination Record"]
+    I -->|No| J[Final Result]
+    J --> K[Audit and Cost Record]
 ```
 
-**Stack**
+**Technology Stack**
 
-`Python` · `Gemini` · `MCP` · `SQLite` · `Streamlit` · `Tool Calling` · `Agentic AI` · `Human-in-the-Loop`
+`Python` `Gemini` `MCP` `SQLite` `Agentic AI` `Tool Calling` `Streamlit`
 
-**Links**
-
-[View Repository →](https://github.com/xmohamedtariq/AquaMindAI-Agent)
-
-[Open Live Application →](https://aquamindai-agent-mohammed-tariq1.vercel.app/)
+[Case Study](https://mohammed-tariq-portfolio.netlify.app/projects/aquamind-ai/) · [GitHub Repository](https://github.com/xmohamedtariq/AquaMindAI-Agent) · [Live Demo](https://aquamindai-agent-mohammed-tariq1.vercel.app/) · [Project Showcase](https://xmohamedtariq.github.io/AquaMindAI-Agent-Showcase/)
 
 ---
 
 ## 02 — Yemen Opportunity Navigator
 
-### Multilingual Retrieval-Augmented Generation Platform
+### Multilingual Knowledge and Retrieval Intelligence
 
-<p align="center">
-  <img src="./public/projects/yemen-opportunity-navigator.png" alt="Yemen Opportunity Navigator Project" width="100%" />
-</p>
+<a href="https://mohammed-tariq-portfolio.netlify.app/projects/yemen-opportunity-navigator/">
+  <img src="./public/projects/yemen-opportunity-navigator.webp" width="100%" alt="Editorial illustration of multilingual retrieval, knowledge discovery and opportunities in Yemen" />
+</a>
 
-Yemen Opportunity Navigator is a bilingual RAG platform designed to help Yemeni students and professionals discover scholarships, internships, fellowships, grants, and other opportunities from distributed sources.
+A bilingual retrieval-augmented generation platform that helps Yemeni students and professionals discover scholarships, internships, fellowships, grants, and other opportunities.
 
-The system combines dense semantic retrieval, lexical retrieval, Reciprocal Rank Fusion, multilingual reranking, grounded answer generation, citations, authentication, favorites, and search history.
+The system transforms distributed information into searchable knowledge and generates grounded answers supported by source citations.
 
-### Retrieval Architecture
+### Core Capabilities
 
-```mermaid
-flowchart LR
-    Q["User Query"] --> E["Multilingual E5 Embedding"]
-    E --> V["Vector Retrieval"]
-    Q --> B["BM25 Retrieval"]
-
-    V --> R["Reciprocal Rank Fusion"]
-    B --> R
-
-    R --> C["Candidate Pool"]
-    C --> RR["Cohere Reranker"]
-    RR --> T["Top Evidence"]
-    T --> G["Grounded Generation"]
-    G --> A["Answer + Citations"]
-```
+- Arabic and English retrieval.
+- Multilingual semantic embeddings.
+- Dense vector search.
+- BM25 lexical retrieval.
+- Hybrid Reciprocal Rank Fusion.
+- Cohere reranking.
+- Evidence-backed answer generation.
+- Source citations.
+- Authentication.
+- Favorites and search history.
 
 ### Evaluation Evidence
 
 | Metric | Result |
-|---|---:|
+| :--- | :---: |
 | Indexed Knowledge Chunks | **5,802** |
-| Golden Questions | **30** |
+| Golden Evaluation Questions | **30** |
 | Recall@5 | **100%** |
 | RAGAS Average | **0.9526** |
 | Faithfulness | **0.9875** |
 | Context Precision | **1.000** |
 | Context Recall | **1.000** |
 
-### Core Capabilities
+### Retrieval Architecture
 
-- Arabic and English retrieval
-- multilingual embeddings
-- Chroma vector database
-- BM25 lexical retrieval
-- hybrid Reciprocal Rank Fusion
-- multilingual reranking
-- evidence-backed answers
-- source citations
-- authentication
-- favorites
-- search history
-- public Streamlit deployment
+```mermaid
+flowchart LR
+    Q[User Query] --> E[Multilingual Embeddings]
+    Q --> B[BM25 Search]
+    E --> V[Vector Search]
+    V --> R[Hybrid RRF]
+    B --> R
+    R --> C[Cohere Reranker]
+    C --> T[Retrieved Evidence]
+    T --> G[Grounded Generation]
+    G --> A[Answer and Citations]
+```
 
-**Stack**
+**Technology Stack**
 
-`E5 Multilingual` · `Chroma` · `BM25` · `Hybrid RRF` · `Cohere` · `RAGAS` · `Supabase` · `Streamlit`
+`Python` `RAG` `E5` `Chroma` `BM25` `Cohere` `RAGAS` `Supabase` `Streamlit`
 
-**Links**
-
-[View Repository →](https://github.com/xmohamedtariq/Yemen_Opportunity_Navigator_RAG)
-
-[Open Live Application →](https://yemen-opportunity-navigator.streamlit.app/)
+[Case Study](https://mohammed-tariq-portfolio.netlify.app/projects/yemen-opportunity-navigator/) · [GitHub Repository](https://github.com/xmohamedtariq/Yemen_Opportunity_Navigator_RAG) · [Live Demo](https://yemen-opportunity-navigator.streamlit.app/)
 
 ---
 
 ## 03 — Madinah Crowd Prediction
 
-I forecast minute-level crowd counts and reconstructed missing camera readings for the Madinah Ethical AI competition. My solo entry ranked **89th of 459 teams** on the final private leaderboard with a score of **0.722**.
+### Predictive Intelligence for Crowd Dynamics
 
-[Model and validation reports](https://github.com/xmohamedtariq/Madinah-Ethical-AI-Crowd-Prediction) · [Final standings](https://www.kaggle.com/competitions/MDA-Ethical-AI-KAUST-Academy/leaderboard)
+<a href="https://mohammed-tariq-portfolio.netlify.app/projects/madinah-crowd-prediction/">
+  <img src="./public/projects/madinah-crowd-prediction.webp" width="100%" alt="Editorial illustration of crowd analytics and time-series forecasting in Madinah" />
+</a>
+
+A competitive machine learning solution developed for the Madinah Ethical AI competition.
+
+The project focuses on forecasting minute-level crowd counts, reconstructing missing observations, and modeling relationships between camera-based time-series data.
+
+The implementation emphasizes task-specific prediction strategies, temporal validation, information availability, and reproducible evaluation.
+
+### Technical Highlights
+
+- Time-series forecasting.
+- Missing observation reconstruction.
+- Hidden-camera prediction.
+- Historical camera relationship modeling.
+- Task-specific prediction methods.
+- Temporal cutoff validation.
+- Baseline fallback strategies.
+- Submission integrity checks.
+
+### Competition Results
+
+| Metric | Result |
+| :--- | :--- |
+| Final Private Leaderboard | **89 / 459 Teams** |
+| Private Leaderboard Score | **0.722** |
+| Prediction Targets | **4,457** |
+| Participation | Individual |
+
+**Technology Stack**
+
+`Python` `Pandas` `NumPy` `Scikit-learn` `Time Series` `Forecasting` `Data Analytics`
+
+[Case Study](https://mohammed-tariq-portfolio.netlify.app/projects/madinah-crowd-prediction/) · [GitHub Repository](https://github.com/xmohamedtariq/Madinah-Ethical-AI-Crowd-Prediction) · [Competition Leaderboard](https://www.kaggle.com/competitions/MDA-Ethical-AI-KAUST-Academy/leaderboard)
 
 ---
 
-## 04 — House Price Prediction — Aden City
+## 04 — House Price Prediction
 
-### Machine Learning & Predictive Analytics
+### Applied Machine Learning and Predictive Analytics
 
-<p align="center">
-  <img src="./public/projects/house-price-prediction-aden.png" alt="House Price Prediction Aden City Project" width="100%" />
-</p>
+<a href="https://mohammed-tariq-portfolio.netlify.app/projects/house-price-prediction-aden/">
+  <img src="./public/projects/house-price-prediction-aden.webp" width="100%" alt="Editorial illustration combining Aden architecture, residential property and regression analytics" />
+</a>
 
-A localized supervised machine-learning project for predicting residential property prices in Aden City using structured housing characteristics.
+A supervised machine learning project for estimating residential property prices in Aden City using structured housing data.
 
-The project demonstrates a complete predictive analytics workflow from data preparation through model training, evaluation, and interpretation.
+The project demonstrates an end-to-end predictive analytics workflow, from data preparation and feature engineering to regression modeling and evaluation.
+
+### Technical Highlights
+
+- Exploratory data analysis.
+- Data preprocessing.
+- Categorical feature encoding.
+- Linear regression.
+- Train-test validation.
+- Predictive performance evaluation.
+- Actual versus predicted visualization.
+
+### Model Evidence
+
+| Metric | Result |
+| :--- | :---: |
+| Dataset Size | **120 Properties** |
+| Input Features | **5** |
+| Training Records | **96** |
+| Test Records | **24** |
+| R² Score | **≈ 0.984** |
+| MAE | **≈ 3,836.66** |
+| RMSE | **≈ 4,416.94** |
 
 ### Machine Learning Workflow
 
 ```mermaid
 flowchart LR
-    A["Housing Dataset"] --> B["Data Validation"]
-    B --> C["Feature Preparation"]
-    C --> D["District Encoding"]
-    D --> E["80 / 20 Train-Test Split"]
-    E --> F["Linear Regression"]
-    F --> G["Predictions"]
-    G --> H["MAE / RMSE / R²"]
-    H --> I["Actual vs Predicted Analysis"]
+    A[Housing Dataset] --> B[Preprocessing]
+    B --> C[Feature Preparation]
+    C --> D[Train-Test Split]
+    D --> E[Linear Regression]
+    E --> F[Predictions]
+    F --> G[Evaluation]
+    G --> H[Visualization]
 ```
 
-### Model Evidence
+The reported results reflect the project's experimental dataset and evaluation split, rather than production-grade real estate valuation accuracy.
 
-| Metric | Result |
-|---|---:|
-| Dataset Size | **120 Properties** |
-| Input Features | **5** |
-| Training Records | **96** |
-| Test Records | **24** |
-| R² | **≈ 0.984** |
-| MAE | **≈ 3,836.66** |
-| RMSE | **≈ 4,416.94** |
+**Technology Stack**
 
-### Predictive Features
+`Python` `Pandas` `NumPy` `Scikit-learn` `Regression` `EDA` `Predictive Analytics`
 
-- property area;
-- number of rooms;
-- bathrooms;
-- building age;
-- district.
-
-The project is intentionally presented as a localized predictive analytics demonstration rather than a claim of production-grade real-estate valuation accuracy.
-
-**Stack**
-
-`Python` · `Pandas` · `NumPy` · `Scikit-learn` · `Regression` · `EDA` · `Predictive Analytics`
-
-**Link**
-
-[View Repository →](https://github.com/xmohamedtariq/House-Price-Prediction-in-Aden-City)
-
-> No public live deployment is currently provided for this project.
+[Case Study](https://mohammed-tariq-portfolio.netlify.app/projects/house-price-prediction-aden/) · [GitHub Repository](https://github.com/xmohamedtariq/House-Price-Prediction-in-Aden-City)
 
 ---
 
 ## 05 — Yemen Opportunities Portal
 
-### Bilingual Web Application & Progressive Web App
+### Accessible Digital Product Development
 
-<p align="center">
-  <img src="./public/projects/yemen-opportunities-portal.png" alt="Yemen Opportunities Portal Project" width="100%" />
-</p>
+<a href="https://mohammed-tariq-portfolio.netlify.app/projects/yemen-opportunities-portal/">
+  <img src="./public/projects/yemen-opportunities-portal.webp" width="100%" alt="Editorial illustration of a bilingual mobile opportunity discovery platform" />
+</a>
 
-Yemen Opportunities Portal is a bilingual Arabic/English platform for discovering educational and career opportunities relevant to Yemeni youth.
+A bilingual Progressive Web Application designed to make educational and career opportunities more accessible to Yemeni youth.
 
-The application demonstrates frontend engineering, localization, responsive design, offline capability, structured information presentation, and Progressive Web App development.
+The project demonstrates how structured information, responsive interfaces, localization, and offline-first capabilities can be combined into a practical digital product.
 
 ### Product Capabilities
 
-- Arabic and English
-- RTL and LTR interfaces
-- search and filtering
-- favorites
-- deadline information
-- responsive mobile experience
-- offline PWA capability
-- keyboard-friendly navigation
-- safe DOM implementation
-- verified external source links
-- GitHub Pages deployment
+- Arabic and English interfaces.
+- RTL and LTR support.
+- Search and filtering.
+- Favorites.
+- Deadline information.
+- Responsive mobile experience.
+- Offline PWA capabilities.
+- Structured opportunity data.
+- Safe DOM implementation.
 
 ### Product Evidence
 
 | Metric | Result |
-|---|---:|
-| Opportunities | **50** |
+| :--- | :--- |
+| Curated Opportunities | **50** |
 | Unique Sources | **43** |
-| Mobile Target | **360px+** |
-| Arabic / English | **Supported** |
-| Offline PWA | **Supported** |
+| Mobile Target | **360px** |
+| Bilingual Interface | Supported |
+| Offline PWA | Supported |
 
-**Stack**
+**Technology Stack**
 
-`HTML5` · `CSS3` · `JavaScript` · `PWA` · `Service Worker` · `LocalStorage` · `RTL` · `Responsive Design`
+`HTML5` `CSS3` `JavaScript` `PWA` `Service Workers` `LocalStorage` `RTL`
 
-**Links**
-
-[View Repository →](https://github.com/xmohamedtariq/yemen-opportunities-portal)
-
-[Open Live Website →](https://xmohamedtariq.github.io/yemen-opportunities-portal/)
+[Case Study](https://mohammed-tariq-portfolio.netlify.app/projects/yemen-opportunities-portal/) · [GitHub Repository](https://github.com/xmohamedtariq/yemen-opportunities-portal) · [Live Demo](https://xmohamedtariq.github.io/yemen-opportunities-portal/)
 
 ---
 
-# Portfolio Experience
-
-The portfolio itself is designed as an engineering product.
-
-It includes:
-
-- premium dark-mode interface;
-- responsive layout;
-- dedicated project case studies;
-- project imagery;
-- reusable structured project data;
-- accessible keyboard focus states;
-- reduced-motion support;
-- custom `MT` identity;
-- downloadable resume;
-- direct GitHub, LinkedIn and Kaggle access;
-- production SEO metadata;
-- Open Graph sharing image;
-- individual project metadata;
-- canonical URLs;
-- structured Person data;
-- sitemap;
-- robots configuration;
-- web manifest;
-- custom favicon;
-- static export;
-- Netlify deployment.
-
----
-
-# Portfolio Architecture
-
-```mermaid
-flowchart TD
-
-    U["Visitor"] --> H["Portfolio Home"]
-
-    H --> HERO["Professional Positioning"]
-    H --> P["Featured Projects"]
-    H --> EXP["Expertise"]
-    H --> ABOUT["About"]
-    H --> BG["Background"]
-    H --> CONTACT["Contact"]
-
-    P --> A["AquaMind AI"]
-    P --> R["Yemen Opportunity Navigator"]
-    P --> ML["House Price Prediction"]
-    P --> W["Yemen Opportunities Portal"]
-
-    A --> CASE["Reusable Project Case Study"]
-    R --> CASE
-    ML --> CASE
-    W --> CASE
-
-    CASE --> GH["GitHub Repository"]
-    CASE --> LIVE["Live Product Where Available"]
-
-    DATA["Structured Project Data"] --> P
-    DATA --> CASE
-
-    SEO["Metadata + OG + Structured Data"] --> H
-    SEO --> CASE
-```
-
-Project information is stored as structured TypeScript data and rendered through reusable components and dynamic project routes.
-
-This keeps the portfolio maintainable and allows additional projects to be added without duplicating page architecture.
-
----
-
-# Case Study Structure
-
-Each featured project has its own dedicated route:
-
-```text
-/projects/aquamind-ai/
-/projects/yemen-opportunity-navigator/
-/projects/madinah-crowd-prediction/
-/projects/house-price-prediction-aden/
-/projects/yemen-opportunities-portal/
-```
-
-Each case study presents:
-
-1. project context;
-2. problem;
-3. solution;
-4. my role;
-5. architecture;
-6. key implementation highlights;
-7. measurable results;
-8. technical challenges;
-9. lessons learned;
-10. technology stack;
-11. repository and live application links.
-
----
-
-# Engineering Philosophy
-
-## Build Systems, Not Demos
-
-My work focuses on combining model intelligence with the engineering components necessary for reliable applications:
-
-```text
-Reasoning
-   +
-Knowledge
-   +
-Tools
-   +
-Memory
-   +
-Permissions
-   +
-Evaluation
-   +
-Observability
-   +
-Deployment
-```
-
-A useful AI system is not defined only by the model it uses.
-
-Reliability also depends on:
-
-- architecture;
-- retrieval quality;
-- deterministic safeguards;
-- permissions;
-- failure handling;
-- evaluation;
-- cost controls;
-- observability;
-- human oversight.
-
----
-
-## Evidence Over Claims
-
-This portfolio intentionally prioritizes measurable evidence such as:
-
-- automated test counts;
-- coverage;
-- retrieval metrics;
-- evaluation scores;
-- execution traces;
-- source citations;
-- architecture;
-- live deployments;
-- reproducible results.
-
-The goal is to make technical capability **demonstrable rather than implied**.
-
----
-
-# Areas of Expertise
+## Areas of Expertise
 
 <table>
 <tr>
@@ -480,76 +341,44 @@ The goal is to make technical capability **demonstrable rather than implied**.
 
 ### AI Agents
 
-- tool calling
-- Plan–Act–Reflect loops
-- memory
-- permissions
-- human approval
-- safety controls
-- auditability
+Autonomous reasoning, tool calling, persistent memory, MCP integrations, permission controls, and agent evaluation.
 
 </td>
 <td width="33%" valign="top">
 
 ### RAG Systems
 
-- semantic retrieval
-- BM25
-- hybrid search
-- reranking
-- citations
-- evaluation
-- multilingual RAG
+Semantic retrieval, hybrid search, vector databases, reranking, citations, and grounded generation.
 
 </td>
 <td width="33%" valign="top">
 
 ### Intelligent Automation
 
-- workflow automation
-- tool orchestration
-- business processes
-- API integration
-- decision support
-- controlled execution
+Workflow orchestration, API integration, connected tools, business processes, and decision support.
 
 </td>
 </tr>
-
 <tr>
 <td width="33%" valign="top">
 
 ### Machine Learning
 
-- supervised learning
-- regression
-- preprocessing
-- evaluation
-- predictive modeling
-- scikit-learn
+Supervised learning, regression, forecasting, preprocessing, model evaluation, and predictive modeling.
 
 </td>
 <td width="33%" valign="top">
 
 ### Data Analytics
 
-- data exploration
-- visualization
-- reporting
-- statistical analysis
-- decision support
+Data exploration, statistical analysis, visualization, reporting, and actionable insights.
 
 </td>
 <td width="33%" valign="top">
 
 ### AI Applications
 
-- architecture
-- implementation
-- testing
-- deployment
-- UX
-- reliability
+System architecture, implementation, evaluation, testing, deployment, and user experience.
 
 </td>
 </tr>
@@ -557,182 +386,179 @@ The goal is to make technical capability **demonstrable rather than implied**.
 
 ---
 
-# Technology Stack
+## Engineering Philosophy
 
-### Artificial Intelligence
+### Intelligence, Engineered.
 
-`AI Agents`  
-`RAG`  
-`MCP`  
-`Tool Calling`  
-`Prompt Engineering`  
-`Human-in-the-Loop`  
-`LLM Evaluation`  
-`Guardrails`  
-`Persistent Memory`
+I believe that an effective AI solution requires more than a capable language model.
 
-### Models & AI Platforms
+It requires a complete system that connects intelligence with knowledge, execution, reliability, and measurable outcomes.
 
-`Google Gemini`  
-`OpenAI`  
-`Claude`  
-`Cohere`  
-`Hugging Face`
+```mermaid
+flowchart TD
+    A[Real-World Problem] --> B[Research and Understanding]
+    B --> C[Solution Architecture]
+    C --> D[AI and Data Integration]
+    D --> E[Implementation]
+    E --> F[Testing and Evaluation]
+    F --> G[Deployment]
+    G --> H[Feedback and Improvement]
+    H --> C
+```
 
-### Retrieval & Search
+My approach is guided by:
 
-`E5 Multilingual Embeddings`  
-`Chroma`  
-`BM25`  
-`Hybrid RRF`  
-`Reranking`
+- Problem-first development.
+- Evidence over unsupported claims.
+- Reliability over unnecessary complexity.
+- Responsible AI and controlled execution.
+- Reproducible technical results.
+- Meaningful user experiences.
+- Continuous learning and improvement.
 
-### Programming & Data
+---
 
-`Python`  
-`TypeScript`  
-`JavaScript`  
-`Pandas`  
-`NumPy`  
-`Scikit-learn`
+## Technology Stack
 
-### Frontend
+### Artificial Intelligence & Agents
 
-`Next.js`  
-`React`  
-`Tailwind CSS`  
-`HTML5`  
-`CSS3`
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Google Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+
+`AI Agents` `MCP` `Tool Calling` `Prompt Engineering` `LLM Evaluation` `Human-in-the-Loop` `Agent Memory`
+
+### Retrieval & Knowledge Systems
+
+`RAG` `E5 Multilingual Embeddings` `Chroma` `BM25` `Hybrid RRF` `Cohere Reranking` `RAGAS`
+
+### Machine Learning & Data Analytics
+
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit_Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+
+`Regression` `Forecasting` `EDA` `Statistical Analysis` `Data Visualization` `Predictive Analytics`
+
+### Software & Frontend Development
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 
 ### Data & Storage
 
-`SQLite`  
-`Supabase`
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
 
-### Deployment & Engineering
+### Deployment & Development Tools
 
-`Git`  
-`GitHub`  
-`Netlify`  
-`Vercel`  
-`GitHub Pages`  
-`Streamlit`  
-`Hugging Face Spaces`
-
----
-
-# SEO & Discoverability
-
-The portfolio includes a complete search and social-sharing foundation.
-
-### Implemented
-
-- metadata title templates;
-- production `metadataBase`;
-- canonical URLs;
-- Open Graph metadata;
-- Twitter / social preview metadata;
-- project-specific metadata;
-- custom Open Graph image;
-- `robots.txt`;
-- `sitemap.xml`;
-- JSON-LD Person structured data;
-- web manifest;
-- custom application icon;
-- semantic HTML structure.
-
-Production URL:
-
-**https://mohammed-tariq-portfolio.netlify.app**
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=flat-square&logo=netlify&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
 
 ---
 
-# Quality & Engineering Standards
+## Portfolio Experience
 
-The portfolio is built as a lightweight static production site.
+### Editorial Edition
 
-### Latest Verified Lighthouse
+The portfolio is designed as both a professional showcase and a creative digital experience.
 
-| Category | Score |
-|---|---:|
-| Performance | **100** |
-| Accessibility | **95** |
-| Best Practices | **100** |
-| SEO | **100** |
+Its visual identity combines editorial design, computational artwork, expressive project illustrations, and restrained motion.
 
-Accessibility contrast polishing is being used to target full compliance across low-contrast secondary text.
+Rather than relying on generic portfolio templates, the interface is built around the relationship between creativity and technical development.
 
-### Performance Evidence
+### Design Features
 
-| Metric | Result |
-|---|---:|
-| First Contentful Paint | **0.8 s** |
-| Largest Contentful Paint | **0.8 s** |
-| Speed Index | **0.8 s** |
-| Total Blocking Time | **20 ms** |
-| Cumulative Layout Shift | **0** |
+- Custom MT visual identity.
+- Interactive Innovator / Developer hero.
+- Computational SVG artwork.
+- Editorial typography.
+- Alternating project showcase layouts.
+- Five custom conceptual project illustrations.
+- Optimized WebP image assets.
+- Custom colored SVG expertise motifs.
+- Pointer-responsive visual interactions.
+- Subtle transitions and hover effects.
+- Responsive layouts.
+- Reduced-motion considerations.
+- Dedicated technical case studies.
+- Direct professional profile integration.
+- Downloadable resume.
 
-### Production Dependency Audit
+### Visual Identity
 
-```text
-npm audit --omit=dev
-found 0 vulnerabilities
+| Element | Specification |
+| :--- | :--- |
+| Design Direction | Editorial Design |
+| Illustration Style | Editorial Illustration × Computational Art |
+| Background | `#080B12` |
+| Primary Accent | `#22D3EE` |
+| Secondary Accent | `#9EE9E0` |
+| Typography | Modern Sans-serif and Editorial Serif |
+| Artwork | Custom SVG and conceptual AI-assisted illustrations |
+| Image Format | WebP |
+| Interaction | Pointer-driven and CSS motion |
+
+The project illustrations are conceptual visual interpretations, not screenshots or evidence of operational deployments.
+
+---
+
+## Portfolio Architecture
+
+```mermaid
+flowchart TD
+    V[Visitor] --> H[Portfolio Home]
+
+    H --> HERO[Interactive Editorial Hero]
+    H --> P[Editorial Projects]
+    H --> E[Artistic Expertise]
+    H --> A[About]
+    H --> B[Background]
+    H --> C[Contact]
+
+    P --> P1[AquaMind AI]
+    P --> P2[Yemen Opportunity Navigator]
+    P --> P3[Madinah Crowd Prediction]
+    P --> P4[House Price Prediction]
+    P --> P5[Yemen Opportunities Portal]
+
+    P1 --> CS[Project Case Studies]
+    P2 --> CS
+    P3 --> CS
+    P4 --> CS
+    P5 --> CS
+
+    D[Structured TypeScript Data] --> P
+    D --> CS
+
+    CS --> GH[GitHub Repositories]
+    CS --> LIVE[Live Demos Where Available]
+
+    ASSETS[Editorial Illustrations and SVG] --> HERO
+    ASSETS --> P
+    ASSETS --> E
 ```
 
----
-
-# Accessibility
-
-Accessibility is treated as part of the implementation rather than an afterthought.
-
-Implemented considerations include:
-
-- visible keyboard focus states;
-- semantic document structure;
-- descriptive link text;
-- image alternative text;
-- reduced-motion support;
-- mobile touch targets;
-- valid page language;
-- responsive navigation;
-- accessible headings;
-- keyboard-focusable controls;
-- contrast optimization.
+The portfolio separates project data from presentation components, making it easier to maintain, extend, and introduce additional projects.
 
 ---
 
-# Responsive Design
-
-The interface is designed for:
-
-- desktop;
-- laptop;
-- tablet;
-- mobile;
-- narrow mobile screens.
-
-Key responsive behaviors include:
-
-- adaptive typography;
-- flexible project grids;
-- responsive metric layouts;
-- mobile navigation;
-- wrapping action buttons;
-- responsive project visuals;
-- optimized content widths.
-
----
-
-# Project Structure
+## Project Structure
 
 ```text
-mohammed-tariq-portfolio/
+Mohammed-Tariq-portfolio/
 │
 ├── app/
 │   ├── projects/
 │   │   └── [slug]/
 │   │       └── page.tsx
-│   │
 │   ├── globals.css
 │   ├── icon.svg
 │   ├── layout.tsx
@@ -740,25 +566,27 @@ mohammed-tariq-portfolio/
 │   └── page.tsx
 │
 ├── components/
-│   └── FeaturedProjects.tsx
+│   ├── EditorialHero.tsx
+│   ├── EditorialProjects.tsx
+│   └── ArtisticExpertise.tsx
 │
 ├── data/
 │   └── projects.ts
 │
 ├── public/
 │   ├── projects/
-│   │   ├── aquamind-ai.png
-│   │   ├── yemen-opportunity-navigator.png
-│   │   ├── madinah-crowd-prediction.png
-│   │   ├── house-price-prediction-aden.png
-│   │   └── yemen-opportunities-portal.png
+│   │   ├── aquamind-ai.webp
+│   │   ├── yemen-opportunity-navigator.webp
+│   │   ├── madinah-crowd-prediction.webp
+│   │   ├── house-price-prediction-aden.webp
+│   │   └── yemen-opportunities-portal.webp
 │   │
 │   ├── Mohammed-Tariq-Resume.pdf
 │   ├── mt-icon.svg
 │   ├── og-image.png
 │   ├── robots.txt
-│   ├── site.webmanifest
-│   └── sitemap.xml
+│   ├── sitemap.xml
+│   └── site.webmanifest
 │
 ├── next.config.ts
 ├── netlify.toml
@@ -767,34 +595,83 @@ mohammed-tariq-portfolio/
 └── README.md
 ```
 
+The structure above highlights the primary components and assets used by the editorial portfolio.
+
 ---
 
-# Local Development
+## Quality & Accessibility
 
-## Requirements
+The portfolio is designed with performance, maintainability, and accessibility in mind.
+
+### Engineering Considerations
+
+- TypeScript-based implementation.
+- Reusable React components.
+- Structured project data.
+- Static production export.
+- WebP image assets.
+- Responsive image dimensions.
+- Semantic HTML.
+- Descriptive image alternative text.
+- Keyboard-visible focus states.
+- Responsive navigation.
+- Reduced-motion considerations.
+
+### Verification
+
+```bash
+npm run lint
+npx tsc --noEmit
+npm run build
+npm audit --omit=dev
+```
+
+Lighthouse and production performance measurements should be repeated following significant interface or asset changes.
+
+Previous project evaluation results are documented within their respective case studies.
+
+---
+
+## SEO & Discoverability
+
+The portfolio includes a technical foundation for search engines and professional discoverability:
+
+- Page-specific metadata.
+- Canonical URLs.
+- Open Graph metadata.
+- Social sharing previews.
+- Project-specific metadata.
+- JSON-LD structured data.
+- XML sitemap.
+- Robots configuration.
+- Web manifest.
+- Custom favicon.
+
+**Production Website**
+
+https://mohammed-tariq-portfolio.netlify.app/
+
+---
+
+## Local Development
+
+### Requirements
 
 - Node.js
 - npm
+- Git
 
-Clone the repository:
+### Installation
 
 ```bash
 git clone https://github.com/xmohamedtariq/Mohammed-Tariq-portfolio.git
-```
 
-Enter the project:
-
-```bash
 cd Mohammed-Tariq-portfolio
-```
 
-Install dependencies:
-
-```bash
 npm install
 ```
 
-Run the development server:
+### Development Server
 
 ```bash
 npm run dev
@@ -806,29 +683,25 @@ Open:
 http://localhost:3000
 ```
 
----
-
-# Production Build
-
-Create the optimized static production build:
+### Production Build
 
 ```bash
 npm run build
 ```
 
-The portfolio uses:
+The application uses Next.js static export:
 
 ```ts
 output: "export"
 ```
 
-Next.js generates the static site inside:
+The production website is generated in:
 
 ```text
 out/
 ```
 
-To test the static production output locally:
+To preview the production output locally:
 
 ```bash
 npx serve out
@@ -836,11 +709,11 @@ npx serve out
 
 ---
 
-# Deployment
+## Deployment
 
-The portfolio is deployed on **Netlify**.
+The portfolio is hosted on Netlify using a static production deployment.
 
-Build configuration:
+### Build Configuration
 
 ```toml
 [build]
@@ -851,45 +724,32 @@ Build configuration:
   NETLIFY_NEXT_PLUGIN_SKIP = "true"
 ```
 
-Production:
+The configured deployment workflow publishes updates from the main GitHub branch.
 
-### [mohammed-tariq-portfolio.netlify.app](https://mohammed-tariq-portfolio.netlify.app/)
-
-The site is automatically redeployed when updates are pushed to the `main` branch.
-
----
-
-# Background
-
-I develop AI agents, retrieval systems and predictive models, and evaluate them against the tasks they are built to handle.
-
-My work increasingly focuses on the intersection of:
-
-```text
-Engineering
-     ×
-Artificial Intelligence
-     ×
-Automation
-     ×
-Data
+```mermaid
+flowchart LR
+    A[Local Development] --> B[Type Checking]
+    B --> C[Production Build]
+    C --> D[GitHub]
+    D --> E[Netlify]
+    E --> F[Live Portfolio]
 ```
 
-This combination influences how I approach AI development: not as isolated model usage, but as the design of complete technical systems.
+[Visit Production Website](https://mohammed-tariq-portfolio.netlify.app/)
 
 ---
 
-# Education
+## Education
 
-### B.Sc. in Mechatronics Engineering
+**B.Sc. in Mechatronics Engineering**
 
-**University of Science and Technology — Aden**
+University of Science and Technology — Aden, Yemen
 
 2026
 
 ---
 
-# Selected Certifications
+## Selected Certifications
 
 - Google Advanced Data Analytics Professional
 - IBM AI Fundamentals
@@ -901,55 +761,61 @@ This combination influences how I approach AI development: not as isolated model
 
 ---
 
-# Current Direction
+## Current Direction
 
-I am focused on building and improving systems involving:
+My professional focus is on developing practical AI solutions that combine intelligent reasoning, reliable architecture, automation, data, and meaningful user experiences.
 
-- autonomous AI agents;
-- agent reliability;
-- Model Context Protocol;
-- retrieval-augmented generation;
-- AI workflow automation;
-- LLM evaluation;
-- human-in-the-loop systems;
-- intelligent decision-support systems;
-- production AI applications.
+Areas of ongoing interest include:
 
-A major current focus is the continued evolution of **AquaMind AI** from an autonomous engineering investigation agent toward a broader predictive and operational intelligence platform.
+- Agentic AI and autonomous systems.
+- Model Context Protocol integrations.
+- Retrieval-augmented generation.
+- Intelligent workflow automation.
+- Applied machine learning.
+- Predictive intelligence.
+- AI evaluation and reliability.
+- Data-driven decision support.
+- AI product development.
+- Responsible and human-centered AI.
 
 ---
 
-# What I Look For
+## Professional Opportunities
 
-I am particularly interested in opportunities involving:
+I am open to remote opportunities, technical collaborations, and projects involving:
 
 - AI Solutions Development
-- AI Agent Development
 - Applied AI Engineering
+- AI Agent Development
 - RAG Engineering
 - Intelligent Automation
 - Generative AI Applications
 - Machine Learning
 - Data Analytics
 
-I am open to **remote opportunities** and engineering roles where AI is used to solve real operational or business problems.
+I am interested in building solutions that create measurable technical, operational, and business value.
 
 ---
 
-# Contact
+## Connect
 
 <div align="center">
 
-### Let's build intelligent systems.
+### Let's build something intelligent.
 
-[![Email](https://img.shields.io/badge/Email-x.mohamedtariq%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:x.mohamedtariq@gmail.com)
+Ideas become meaningful when they are transformed into solutions.
+
+<br />
+
+[![Email](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:x.mohamedtariq@gmail.com)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Mohammed_Tariq-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohammed-tariq-3a1a0824a/)
 
 [![GitHub](https://img.shields.io/badge/GitHub-xmohamedtariq-181717?style=for-the-badge&logo=github)](https://github.com/xmohamedtariq)
+
 [![Kaggle](https://img.shields.io/badge/Kaggle-xmohamedtariq-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://www.kaggle.com/xmohamedtariq)
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Live-22D3EE?style=for-the-badge&logo=netlify&logoColor=white)](https://mohammed-tariq-portfolio.netlify.app/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Explore_My_Work-22D3EE?style=for-the-badge&logo=netlify&logoColor=black)](https://mohammed-tariq-portfolio.netlify.app/)
 
 <br />
 
@@ -961,8 +827,16 @@ I am open to **remote opportunities** and engineering roles where AI is used to 
 
 <div align="center">
 
-Built with **Next.js · TypeScript · Tailwind CSS**
+<img src="./public/mt-icon.svg" width="42" alt="MT Logo" />
 
-Designed and developed by **Mohammed Tariq**
+**Mohammed Tariq**
+
+AI Solutions Developer
+
+*Intelligence. Creativity. Engineering.*
+
+Designed and developed with purpose.
+
+© 2026 Mohammed Tariq
 
 </div>
