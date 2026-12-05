@@ -1,7 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import FeaturedProjects from "../components/FeaturedProjects";
-import { FaGithub, FaLinkedinIn } from "react-icons/fa";
+import { FaGithub, FaKaggle, FaLinkedinIn } from "react-icons/fa";
 import { HiOutlineEnvelope, HiOutlineDocumentText } from "react-icons/hi2";
 
 const expertise = [
@@ -398,6 +398,15 @@ export default function Home() {
             </a>
 
             <a
+              href="https://www.kaggle.com/xmohamedtariq"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="rounded-full border border-white/15 px-7 py-3.5 text-sm font-semibold transition hover:border-white/40 hover:bg-white/5"
+            >
+              <FaKaggle className="mr-2 inline-block text-lg align-[-2px]" /> Kaggle &#8599;
+            </a>
+
+            <a
               href="/Mohammed-Tariq-Resume.pdf"
               target="_blank"
               className="rounded-full border border-white/15 px-7 py-3.5 text-sm font-semibold transition hover:border-white/40 hover:bg-white/5"
@@ -430,6 +439,15 @@ export default function Home() {
               className="transition hover:text-white"
             >
               <FaGithub className="mr-2 inline-block text-lg align-[-2px]" /> GitHub &#8599;
+            </a>
+
+            <a
+              href="https://www.kaggle.com/xmohamedtariq"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="transition hover:text-white"
+            >
+              <FaKaggle className="mr-2 inline-block text-lg align-[-2px]" /> Kaggle &#8599;
             </a>
 
             <a

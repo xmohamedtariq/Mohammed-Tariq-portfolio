@@ -14,6 +14,7 @@ Building intelligent AI systems that combine reasoning, retrieval, tools, memory
 
 [![Portfolio](https://img.shields.io/badge/Live_Portfolio-Visit-22D3EE?style=for-the-badge&logo=netlify&logoColor=white)](https://mohammed-tariq-portfolio.netlify.app/)
 [![GitHub](https://img.shields.io/badge/GitHub-xmohamedtariq-181717?style=for-the-badge&logo=github)](https://github.com/xmohamedtariq)
+[![Kaggle](https://img.shields.io/badge/Kaggle-xmohamedtariq-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://www.kaggle.com/xmohamedtariq)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Mohammed_Tariq-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohammed-tariq-3a1a0824a/)
 [![Email](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:x.mohamedtariq@gmail.com)
 
@@ -330,7 +331,7 @@ It includes:
 - reduced-motion support;
 - custom `MT` identity;
 - downloadable resume;
-- direct GitHub and LinkedIn access;
+- direct GitHub, LinkedIn and Kaggle access;
 - production SEO metadata;
 - Open Graph sharing image;
 - individual project metadata;
@@ -946,6 +947,7 @@ I am open to **remote opportunities** and engineering roles where AI is used to 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Mohammed_Tariq-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohammed-tariq-3a1a0824a/)
 
 [![GitHub](https://img.shields.io/badge/GitHub-xmohamedtariq-181717?style=for-the-badge&logo=github)](https://github.com/xmohamedtariq)
+[![Kaggle](https://img.shields.io/badge/Kaggle-xmohamedtariq-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://www.kaggle.com/xmohamedtariq)
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Live-22D3EE?style=for-the-badge&logo=netlify&logoColor=white)](https://mohammed-tariq-portfolio.netlify.app/)
 

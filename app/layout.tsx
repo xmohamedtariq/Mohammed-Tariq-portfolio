@@ -110,6 +110,7 @@ const personSchema = {
   email: "mailto:x.mohamedtariq@gmail.com",
   sameAs: [
     "https://github.com/xmohamedtariq",
+    "https://www.kaggle.com/xmohamedtariq",
     "https://www.linkedin.com/in/mohammed-tariq-3a1a0824a/",
   ],
   knowsAbout: [
