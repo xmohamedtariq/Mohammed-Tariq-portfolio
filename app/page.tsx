@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Link from "next/link";
 import FeaturedProjects from "../components/FeaturedProjects";
 import { FaGithub, FaLinkedinIn } from "react-icons/fa";
 import { HiOutlineEnvelope, HiOutlineDocumentText } from "react-icons/hi2";
@@ -83,7 +84,7 @@ export default function Home() {
             </a>
 
             <a
-              href="https://mail.google.com/mail/?view=cm&fs=1&to=x.mohamedtariq@gmail.com&su=Portfolio%20Contact"
+              href="mailto:x.mohamedtariq@gmail.com?subject=Portfolio%20Contact"
               className="rounded-full border border-white/15 px-5 py-2.5 font-medium text-white transition hover:bg-white hover:text-black"
             >
               Let&apos;s Talk
@@ -126,7 +127,7 @@ export default function Home() {
               </a>
 
               <a
-                href="https://mail.google.com/mail/?view=cm&fs=1&to=x.mohamedtariq@gmail.com&su=Portfolio%20Contact"
+                href="mailto:x.mohamedtariq@gmail.com?subject=Portfolio%20Contact"
                 className="block rounded-xl px-4 py-3 text-sm text-cyan-400 hover:bg-white/5"
               >
                 Contact
@@ -139,58 +140,50 @@ export default function Home() {
       {/* Hero */}
       <section
         id="home"
-        className="relative mx-auto flex min-h-screen max-w-7xl items-center overflow-hidden px-6 pt-24 lg:px-8"
+        className="relative mx-auto grid min-h-screen max-w-7xl items-center gap-12 overflow-hidden px-6 pb-16 pt-32 lg:grid-cols-[1.08fr_0.92fr] lg:gap-16 lg:px-8"
       >
-        <div className="pointer-events-none absolute right-[-150px] top-[180px] h-[500px] w-[500px] rounded-full bg-cyan-500/10 blur-[120px]" />
+        <div className="pointer-events-none absolute right-0 top-1/4 h-96 w-96 rounded-full bg-cyan-500/10 blur-[120px]" />
 
-        <div className="relative z-10 max-w-5xl">
-          <p className="mb-7 text-sm font-medium uppercase tracking-[0.3em] text-cyan-400">
+        <div className="relative min-w-0">
+          <p className="mb-6 text-sm font-medium uppercase tracking-[0.24em] text-cyan-400">
             AI Solutions Developer
           </p>
-
-          <h1 className="text-5xl font-semibold leading-[1.02] tracking-[-0.04em] sm:text-6xl md:text-7xl lg:text-[90px]">
-            Building intelligent
-            <span className="block text-gray-400">AI solutions.</span>
+          <h1 className="text-5xl font-semibold leading-[1.04] tracking-[-0.045em] sm:text-6xl xl:text-7xl">
+            I build AI agents for engineering teams.
           </h1>
-
-          <p className="mt-8 max-w-2xl text-lg leading-8 text-gray-400 md:text-xl">
-            I build AI agents, RAG systems, intelligent automation,
-            machine learning solutions, and data-driven applications designed
-            to solve real-world problems.
+          <p className="mt-6 max-w-xl text-lg leading-8 text-slate-300">
+            With a background in mechatronics, I built AquaMind AI to help investigate
+            desalination plant anomalies. I also build bilingual search tools that
+            help people in Yemen find opportunities.
           </p>
-
-          <div className="mt-10 flex flex-wrap gap-4">
-            <a
-              href="#projects"
-              className="rounded-full bg-white px-7 py-3.5 text-sm font-semibold text-black transition hover:bg-cyan-400"
-            >
+          <div className="mt-8 flex flex-wrap gap-3">
+            <a href="#projects" className="rounded-full bg-white px-6 py-3.5 text-sm font-semibold text-black transition hover:bg-cyan-400">
               View My Work
             </a>
-
-            <a
-              href="/Mohammed-Tariq-Resume.pdf"
-              download
-              className="rounded-full border border-white/15 px-7 py-3.5 text-sm font-semibold transition hover:border-white/40 hover:bg-white/5"
-            >
+            <a href="/Mohammed-Tariq-Resume.pdf" download className="rounded-full border border-white/25 px-6 py-3.5 text-sm font-semibold transition hover:bg-white/5">
               Download Resume
             </a>
           </div>
-
-          <div className="mt-14 flex flex-wrap gap-x-8 gap-y-4 text-sm text-gray-400">
-            <span>AI Agents</span>
-            <span>RAG Systems</span>
-            <span>MCP</span>
-            <span>Automation</span>
-            <span>Machine Learning</span>
-            <span>Data Analytics</span>
-          </div>
-
-          <div className="mt-8 flex flex-wrap items-center gap-3 text-sm text-gray-400">
+          <p className="mt-7 flex flex-wrap items-center gap-x-3 gap-y-1 text-sm text-slate-300">
             <span>Aden, Yemen</span>
-            <span>&bull;</span>
+            <span aria-hidden="true" className="text-cyan-400">·</span>
             <span>Open to Remote Opportunities</span>
-          </div>
+          </p>
         </div>
+
+        <figure className="relative min-w-0 rounded-3xl border border-cyan-300/20 bg-[#101824] p-5 shadow-2xl sm:p-7">
+          <figcaption className="mb-5">
+            <p className="text-sm font-medium text-cyan-300">AquaMind AI</p>
+            <h2 className="mt-2 text-2xl font-semibold tracking-tight sm:text-3xl">Investigating a drop in water output</h2>
+          </figcaption>
+          <Image src="/projects/aquamind-flow-trend.webp" width={594} height={304} sizes="(min-width: 1024px) 480px, 90vw" alt="AquaMind dashboard showing permeate flow for Train 1 below its dashed baseline." priority className="h-auto w-full rounded-xl" />
+          <p className="mt-5 text-base leading-7 text-slate-300">
+            In this demo, Train 1 produces 37 m³/h, down 18.1%. The agent compares flow and pressure trends and proposes checks for the engineer.
+          </p>
+          <Link href="/projects/aquamind-ai/" className="mt-5 inline-flex items-center gap-2 font-medium text-cyan-300 hover:underline">
+            Explore the investigation <span aria-hidden="true">→</span>
+          </Link>
+        </figure>
       </section>
 
       <FeaturedProjects />
@@ -380,10 +373,10 @@ export default function Home() {
 
           <div className="mt-10 flex flex-wrap gap-4">
             <a
-              href="https://mail.google.com/mail/?view=cm&fs=1&to=x.mohamedtariq@gmail.com&su=Portfolio%20Contact"
+              href="mailto:x.mohamedtariq@gmail.com?subject=Portfolio%20Contact"
               className="rounded-full bg-white px-7 py-3.5 text-sm font-semibold text-black transition hover:bg-cyan-400"
             >
-              <HiOutlineEnvelope className="mr-2 inline-block text-lg align-[-2px]" /> Email Me
+              <HiOutlineEnvelope className="mr-2 inline-block text-lg align-[-2px]" /> x.mohamedtariq@gmail.com
             </a>
 
             <a
@@ -449,7 +442,7 @@ export default function Home() {
             </a>
 
             <a
-              href="https://mail.google.com/mail/?view=cm&fs=1&to=x.mohamedtariq@gmail.com&su=Portfolio%20Contact"
+              href="mailto:x.mohamedtariq@gmail.com?subject=Portfolio%20Contact"
               className="transition hover:text-white"
             >
               Email

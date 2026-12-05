@@ -142,6 +142,17 @@ export default async function ProjectPage({
               </a>
             )}
 
+            {project.leaderboard && (
+              <a
+                href={project.leaderboard}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="rounded-full bg-white px-6 py-3 text-sm font-semibold text-black transition hover:bg-cyan-400"
+              >
+                Kaggle Standings &#8599;
+              </a>
+            )}
+
             <a
               href={project.github}
               target="_blank"

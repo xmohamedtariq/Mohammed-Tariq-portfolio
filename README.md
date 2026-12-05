@@ -199,7 +199,15 @@ flowchart LR
 
 ---
 
-## 03 — House Price Prediction — Aden City
+## 03 — Madinah Crowd Prediction
+
+I forecast minute-level crowd counts and reconstructed missing camera readings for the Madinah Ethical AI competition. My solo entry ranked **89th of 459 teams** on the final private leaderboard with a score of **0.722**.
+
+[Model and validation reports](https://github.com/xmohamedtariq/Madinah-Ethical-AI-Crowd-Prediction) · [Final standings](https://www.kaggle.com/competitions/MDA-Ethical-AI-KAUST-Academy/leaderboard)
+
+---
+
+## 04 — House Price Prediction — Aden City
 
 ### Machine Learning & Predictive Analytics
 
@@ -259,7 +267,7 @@ The project is intentionally presented as a localized predictive analytics demon
 
 ---
 
-## 04 — Yemen Opportunities Portal
+## 05 — Yemen Opportunities Portal
 
 ### Bilingual Web Application & Progressive Web App
 
@@ -384,6 +392,7 @@ Each featured project has its own dedicated route:
 ```text
 /projects/aquamind-ai/
 /projects/yemen-opportunity-navigator/
+/projects/madinah-crowd-prediction/
 /projects/house-price-prediction-aden/
 /projects/yemen-opportunities-portal/
 ```
@@ -739,6 +748,7 @@ mohammed-tariq-portfolio/
 │   ├── projects/
 │   │   ├── aquamind-ai.png
 │   │   ├── yemen-opportunity-navigator.png
+│   │   ├── madinah-crowd-prediction.png
 │   │   ├── house-price-prediction-aden.png
 │   │   └── yemen-opportunities-portal.png
 │   │

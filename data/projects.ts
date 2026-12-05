@@ -11,6 +11,7 @@ export type Project = {
     label: string;
   }[];
   github: string;
+  leaderboard?: string;
   live: string | null;
   featured: boolean;
 
@@ -130,7 +131,7 @@ export const projects: Project[] = [
     year: "2026",
 
     summary:
-      "A bilingual retrieval-augmented generation system for discovering opportunities using semantic retrieval, BM25, hybrid ranking, reranking, citations, and systematic evaluation.",
+      "A bilingual search tool for opportunities in Yemen. Across 30 evaluation questions, it retrieved a relevant source among the top five results for every question.",
 
     tags: [
       "RAG",
@@ -224,8 +225,58 @@ export const projects: Project[] = [
   },
 
   {
-    slug: "house-price-prediction-aden",
+    slug: "madinah-crowd-prediction",
     number: "03",
+    title: "Madinah Crowd Prediction",
+    category: "Time-Series Forecasting",
+    year: "2026",
+    summary:
+      "I used minute-by-minute camera counts to forecast crowds and reconstruct gaps in Madinah. My solo entry placed 89th among 459 teams in the Madinah Ethical AI competition.",
+    tags: ["Time Series", "Python", "pandas", "scikit-learn"],
+    metrics: [
+      { value: "89/459", label: "Final Kaggle Rank" },
+      { value: "0.722", label: "Private Score" },
+      { value: "4,457", label: "Test Targets" },
+    ],
+    github: "https://github.com/xmohamedtariq/Madinah-Ethical-AI-Crowd-Prediction",
+    leaderboard: "https://www.kaggle.com/competitions/MDA-Ethical-AI-KAUST-Academy/leaderboard",
+    live: null,
+    featured: false,
+
+    problem:
+      "A camera count is missing at 11:05. To fill a gap, the model can use the next available reading. To forecast that same count from 11:00, it can only use information available by 11:00. The competition tested both settings, including cameras hidden from view.",
+    solution:
+      "I selected a method for each task. For forecasts, I combined historical camera relationships with observations available at the cutoff. For gaps, I used counts on either side and patterns from nearby cameras. I kept the baseline estimate for cameras with no training history.",
+    role:
+      "I competed individually. I developed the prediction pipeline, compared methods on two development recordings, audited the submission files and documented which experiments helped on each task.",
+    architecture: [
+      "Read each target’s camera, timestamp and prediction task.",
+      "Check camera history and identify which observations the task permits.",
+      "Apply the task-specific model or retain the archived baseline estimate.",
+      "Restore submission order and check every count and target ID.",
+    ],
+    highlights: [
+      "Separate methods for future counts, hidden cameras and gaps in recordings.",
+      "Cutoff checks across 62 sampled targets on two development recordings.",
+      "A baseline fallback for 644 targets from five previously unseen cameras.",
+    ],
+    results: [
+      "Final private leaderboard position: 89 of 459 teams, with a score of 0.722. Lower scores ranked higher.",
+      "The saved production run produced 4,457 unique predictions in sample order. Every count was finite and nonnegative.",
+      "On the two development recordings, average absolute error for missing counts fell from 5.87 to 5.53 people on Friday and from 4.22 to 3.99 on Saturday.",
+    ],
+    challenges: [
+      "The local replay covered 3,719 of the 4,457 official targets. Both development recordings also informed model selection.",
+      "Hidden-camera forecasting improved on Friday and worsened on Saturday, making the per-recording comparison important.",
+    ],
+    lessons: [
+      "The information available at prediction time determines how to validate a forecast. A reading that helps fill yesterday’s gap would reveal the future in a live forecast.",
+    ],
+  },
+
+  {
+    slug: "house-price-prediction-aden",
+    number: "04",
     title: "House Price Prediction — Aden City",
     category: "Machine Learning · Data Analytics",
     year: "2025",
@@ -316,7 +367,7 @@ export const projects: Project[] = [
 
   {
     slug: "yemen-opportunities-portal",
-    number: "04",
+    number: "05",
     title: "Yemen Opportunities Portal",
     category: "Bilingual Web Application · PWA",
     year: "2026",
