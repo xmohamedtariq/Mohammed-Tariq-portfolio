@@ -72,3 +72,67 @@ section[id] {
     scroll-behavior: auto !important;
   }
 }
+.editorial-accent,
+#projects h2,
+#about h2 {
+  font-family: "STIX Two Text", Georgia, "Times New Roman", serif;
+  font-weight: 400;
+  letter-spacing: -0.045em;
+}
+
+.editorial-accent {
+  color: #9ee9e0;
+}
+
+.editorial-print {
+  isolation: isolate;
+  margin: 0.6rem;
+  box-shadow: 0 16px 52px rgb(0 0 0 / 25%);
+}
+
+.editorial-print::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  transform: translate(0.5rem, 0.5rem);
+  border: 1px solid #599997;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .editorial-intro {
+    animation: editorial-arrival 600ms ease-out both;
+  }
+
+  .editorial-print {
+    animation: editorial-arrival 800ms ease-out 80ms backwards;
+  }
+
+  @media (hover: hover) and (pointer: fine) {
+    .editorial-print img {
+      transition: transform 450ms ease-out;
+    }
+
+    .editorial-print:hover img {
+      transform: translate(-3px, -3px) rotate(-0.45deg);
+    }
+  }
+
+  @supports (animation-timeline: view()) {
+    #projects article {
+      animation: editorial-rise linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 65%;
+    }
+  }
+}
+
+@keyframes editorial-arrival {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes editorial-rise {
+  from { transform: translateY(14px); }
+  to { transform: translateY(0); }
+}

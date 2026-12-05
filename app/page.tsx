@@ -1,5 +1,4 @@
 import Image from "next/image";
-import Link from "next/link";
 import FeaturedProjects from "../components/FeaturedProjects";
 import { FaGithub, FaKaggle, FaLinkedinIn } from "react-icons/fa";
 import { HiOutlineEnvelope, HiOutlineDocumentText } from "react-icons/hi2";
@@ -140,21 +139,20 @@ export default function Home() {
       {/* Hero */}
       <section
         id="home"
-        className="relative mx-auto grid min-h-screen max-w-7xl items-center gap-12 overflow-hidden px-6 pb-16 pt-32 lg:grid-cols-[1.08fr_0.92fr] lg:gap-16 lg:px-8"
+        className="relative mx-auto grid min-h-screen max-w-7xl items-center gap-12 overflow-hidden px-6 pb-16 pt-32 lg:grid-cols-[0.9fr_1.1fr] lg:gap-12 lg:px-8"
       >
         <div className="pointer-events-none absolute right-0 top-1/4 h-96 w-96 rounded-full bg-cyan-500/10 blur-[120px]" />
 
-        <div className="relative min-w-0">
+        <div className="editorial-intro relative min-w-0">
           <p className="mb-6 text-sm font-medium uppercase tracking-[0.24em] text-cyan-400">
-            AI Solutions Developer
+            Mohammed Tariq
           </p>
-          <h1 className="text-5xl font-semibold leading-[1.04] tracking-[-0.045em] sm:text-6xl xl:text-7xl">
-            I build AI agents for engineering teams.
+          <h1 className="text-5xl font-semibold leading-[1.01] tracking-[-0.05em] sm:text-7xl xl:text-[5.5rem]">
+            AI Solutions <em className="editorial-accent block">Developer.</em>
           </h1>
           <p className="mt-6 max-w-xl text-lg leading-8 text-slate-300">
-            With a background in mechatronics, I built AquaMind AI to help investigate
-            desalination plant anomalies. I also build bilingual search tools that
-            help people in Yemen find opportunities.
+            I build AI agents that use tools, search systems that answer with sources,
+            and machine learning models that turn data into forecasts.
           </p>
           <div className="mt-8 flex flex-wrap gap-3">
             <a href="#projects" className="rounded-full bg-white px-6 py-3.5 text-sm font-semibold text-black transition hover:bg-cyan-400">
@@ -171,19 +169,17 @@ export default function Home() {
           </p>
         </div>
 
-        <figure className="relative min-w-0 rounded-3xl border border-cyan-300/20 bg-[#101824] p-5 shadow-2xl sm:p-7">
-          <figcaption className="mb-5">
-            <p className="text-sm font-medium text-cyan-300">AquaMind AI</p>
-            <h2 className="mt-2 text-2xl font-semibold tracking-tight sm:text-3xl">Investigating a drop in water output</h2>
-          </figcaption>
-          <Image src="/projects/aquamind-flow-trend.webp" width={594} height={304} sizes="(min-width: 1024px) 480px, 90vw" alt="AquaMind dashboard showing permeate flow for Train 1 below its dashed baseline." priority className="h-auto w-full rounded-xl" />
-          <p className="mt-5 text-base leading-7 text-slate-300">
-            In this demo, Train 1 produces 37 m³/h, down 18.1%. The agent compares flow and pressure trends and proposes checks for the engineer.
-          </p>
-          <Link href="/projects/aquamind-ai/" className="mt-5 inline-flex items-center gap-2 font-medium text-cyan-300 hover:underline">
-            Explore the investigation <span aria-hidden="true">→</span>
-          </Link>
-        </figure>
+        <div className="editorial-print relative min-w-0">
+          <Image
+            src="/artwork/information-in-motion.webp"
+            width={1260}
+            height={840}
+            sizes="(min-width: 1280px) 620px, (min-width: 1024px) 51vw, 100vw"
+            alt="An editorial collage of archive cards, ink dots and a teal prism transforming patterns into ordered paths."
+            priority
+            className="block h-auto w-full"
+          />
+        </div>
       </section>
 
       <FeaturedProjects />
@@ -242,14 +238,13 @@ export default function Home() {
 
           <div>
             <h2 className="max-w-4xl text-4xl font-semibold leading-tight tracking-[-0.03em] sm:text-5xl lg:text-6xl">
-              Engineering thinking applied to intelligent systems.
+              How I build AI solutions.
             </h2>
 
             <div className="mt-10 max-w-3xl space-y-6 text-lg leading-8 text-gray-400">
               <p>
-                I&apos;m Mohammed Tariq, an AI Solutions Developer with a
-                background in Mechatronics Engineering, focused on building
-                practical AI systems around real-world problems.
+                I start with the task someone needs to finish, then decide what the
+                system should retrieve, predict, or automate.
               </p>
 
               <p>
@@ -280,10 +275,7 @@ export default function Home() {
           </p>
 
           <h2 className="max-w-4xl text-4xl font-semibold tracking-[-0.03em] sm:text-5xl lg:text-6xl">
-            Engineering foundation.
-            <span className="block text-gray-400">
-              AI-focused execution.
-            </span>
+            Education and experience.
           </h2>
 
           <div className="mt-16 grid gap-6 lg:grid-cols-2">

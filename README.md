@@ -861,7 +861,7 @@ The site is automatically redeployed when updates are pushed to the `main` branc
 
 # Background
 
-I come from a **Mechatronics Engineering** background and apply engineering thinking to modern AI systems.
+I develop AI agents, retrieval systems and predictive models, and evaluate them against the tasks they are built to handle.
 
 My work increasingly focuses on the intersection of:
 
