@@ -1,137 +1,48 @@
-import Image from "next/image";
-import { FaGithub, FaKaggle, FaLinkedinIn } from "react-icons/fa";
-import { HiOutlineEnvelope, HiOutlineDocumentText } from "react-icons/hi2";
-import EditorialHero from "../components/EditorialHero";
-import EditorialProjects from "../components/EditorialProjects";
-import ArtisticExpertise from "../components/ArtisticExpertise";
+import Link from "next/link";
+import { Art, email, Folio, Footer, Masthead, orderedProjects, ProjectStory, resume, Socials } from "../components/Magazine";
 
-const resume = "/Mohammed-Tariq-Resume.pdf";
-const email = "mailto:x.mohamedtariq@gmail.com?subject=Portfolio%20Contact";
-const socialLinks = [
-  { name: "LinkedIn", url: "https://www.linkedin.com/in/mohammed-tariq-3a1a0824a/", Icon: FaLinkedinIn, color: "#72b6ef" },
-  { name: "GitHub", url: "https://github.com/xmohamedtariq", Icon: FaGithub, color: "#e5e7eb" },
-  { name: "Kaggle", url: "https://www.kaggle.com/xmohamedtariq", Icon: FaKaggle, color: "#20beff" },
-];
-const navigation = [
-  { title: "Work", href: "#projects" },
-  { title: "Expertise", href: "#expertise" },
-  { title: "About", href: "#about" },
-  { title: "Background", href: "#background" },
-];
 const expertise = [
-  { number: "01", title: "AI Agents", description: "Tool-using AI agents with MCP, persistent memory, permission controls, human oversight, cost tracking and auditable execution." },
-  { number: "02", title: "RAG Systems", description: "Multilingual retrieval, hybrid search, reranking, citations and systematic evaluation of grounded answers." },
-  { number: "03", title: "Intelligent Automation", description: "Workflows connecting AI reasoning with tools, APIs and repeatable business processes." },
-  { number: "04", title: "Machine Learning", description: "Time-series forecasting, supervised learning, missing-data reconstruction, regression and model validation." },
-  { number: "05", title: "Data Analytics", description: "Exploration, analysis, visualization, reporting and evidence-based decision support." },
-  { number: "06", title: "AI Applications", description: "From architecture and implementation to evaluation, deployment and thoughtful user experiences." },
+  ["Agentic AI","Tool-using agents with memory, MCP, permission controls and auditable execution."],
+  ["Retrieval & knowledge","Multilingual RAG, hybrid retrieval, reranking, citations and evaluation."],
+  ["Intelligent automation","Workflows linking AI reasoning to tools, APIs and repeatable tasks."],
+  ["Machine learning","Time-series forecasting, regression, missing-data reconstruction and model validation."],
+  ["Data analytics","Exploration, visualization, reporting and evidence-based decision support."],
+  ["AI applications","Architecture, implementation, testing, deployment and user experience."],
 ];
-const certificates = [
-  "Google Advanced Data Analytics Professional",
-  "IBM AI Fundamentals",
-  "Cisco Introduction to Modern AI",
-  "Elements of AI (2 ECTS)",
-  "Claude 101",
-  "Gemini Certified Educator & Student",
-];
-
-function SocialLinks() {
-  return (
-    <div className="ed-socials" aria-label="Professional profiles">
-      {socialLinks.map(({ name, url, Icon, color }) => (
-        <a key={name} href={url} target="_blank" rel="noopener noreferrer" className="ed-social">
-          <Icon aria-hidden="true" style={{ color }} />
-          <span>{name}</span><span aria-hidden="true" className="ed-arrow">&#8599;</span>
-        </a>
-      ))}
-    </div>
-  );
-}
+const certificates=["Develop Generative AI Applications: Get Started - IBM (Coursera), Dec 2026","Google Advanced Data Analytics Professional","IBM AI Fundamentals","Cisco Introduction to Modern AI","Elements of AI (2 ECTS)","Claude 101","Gemini Certified Educator & Student"];
 
 export default function Home() {
-  return (
-    <main className="ed-home">
-      <a href="#home" className="ed-skip">Skip to content</a>
-      <header className="ed-header">
-        <nav aria-label="Main navigation" className="ed-wrap ed-nav">
-          <a href="#home" className="ed-brand" aria-label="Mohammed Tariq, home">
-            <Image src="/mt-icon.svg" alt="" width={36} height={36} priority />
-            <span>Mohammed Tariq</span>
-          </a>
-          <div className="ed-nav-links">
-            {navigation.map(({ title, href }) => <a key={href} href={href}>{title}</a>)}
-          </div>
-          <div className="ed-nav-actions">
-            <a href={resume} target="_blank" rel="noopener noreferrer" className="ed-nav-resume">Resume <span aria-hidden="true">&#8599;</span></a>
-            <a className="ed-nav-contact" href="#contact">Contact <span aria-hidden="true">&#8599;</span></a>
-          </div>
-          <details className="ed-mobile-nav">
-            <summary>Menu <span aria-hidden="true">+</span></summary>
-            <div>
-              {navigation.map(({ title, href }) => <a key={href} href={href}>{title}</a>)}
-              <a href={resume} target="_blank" rel="noopener noreferrer">Resume &#8599;</a>
-              <a href="#contact">Contact</a>
-            </div>
-          </details>
-        </nav>
-      </header>
-
-      <EditorialHero />
-      <EditorialProjects />
-      <ArtisticExpertise items={expertise} />
-
-      <section id="about" className="ed-section ed-about">
-        <div className="ed-wrap ed-spread">
-          <div>
-            <p className="ed-kicker">About</p>
-            <h2 className="ed-display">Intelligence is<br /> only the <em>beginning.</em></h2>
-          </div>
-          <div className="ed-about-copy">
-            <p className="ed-lead">I build AI systems that connect knowledge, reasoning and execution to real tasks.</p>
-            <p>My work spans agentic AI, retrieval-augmented generation, machine learning, automation and data analytics. I start with the problem, choose the right architecture and make the outcome measurable.</p>
-            <p>Reliability matters as much as capability. I care about reproducible evaluation, controlled execution, human oversight and useful interfaces.</p>
-            <div className="ed-about-rule"><span>Research</span><span>Design</span><span>Build</span><span>Evaluate</span></div>
-          </div>
-        </div>
-      </section>
-
-      <section id="background" className="ed-section">
-        <div className="ed-wrap">
-          <div className="ed-section-heading">
-            <div><p className="ed-kicker">Background</p><h2 className="ed-display">Learning by <em>building.</em></h2></div>
-            <a className="ed-text-link" href={resume} target="_blank" rel="noopener noreferrer">Full resume <span aria-hidden="true">&#8599;</span></a>
-          </div>
-          <div className="ed-credentials">
-            <article><p className="ed-kicker">Education</p><h3>B.Sc. in Mechatronics Engineering</h3><p>University of Science and Technology<br />Aden, Yemen &middot; 2026</p></article>
-            <article><p className="ed-kicker">Relevant Experience</p><h3>AI Model Evaluation &amp; Training</h3><p>Project-based experience in prompt engineering, LLM evaluation, technical accuracy verification and logic auditing.</p></article>
-          </div>
-          <div className="ed-certifications"><h3>Selected certifications</h3><ul>{certificates.map((certificate) => <li key={certificate}>{certificate}</li>)}</ul></div>
-        </div>
-      </section>
-
-      <section id="contact" className="ed-section ed-contact">
-        <div className="ed-wrap">
-          <p className="ed-kicker">Get in touch</p>
-          <div className="ed-contact-spread">
-            <h2 className="ed-display">Let&apos;s make<br /> something <em>matter.</em></h2>
-            <div>
-              <p>Open to AI solutions development, intelligent automation, applied machine learning, data analytics and technical collaboration.</p>
-              <a className="ed-button ed-button-primary" href={email}><HiOutlineEnvelope aria-hidden="true" /> Send an email <span aria-hidden="true">&#8599;</span></a>
-              <div className="ed-resume-actions">
-                <a href={resume} target="_blank" rel="noopener noreferrer" className="ed-text-link"><HiOutlineDocumentText aria-hidden="true" /> View resume &#8599;</a>
-                <a href={resume} download className="ed-text-link">Download PDF &#8595;</a>
-              </div>
-            </div>
-          </div>
-          <SocialLinks />
-        </div>
-      </section>
-      <footer className="ed-footer">
-        <div className="ed-wrap ed-footer-inner">
-          <div>&copy; {2026} Mohammed Tariq <span className="ed-footer-role">AI Solutions Developer</span></div>
-          <a href="#home">Back to top &#8593;</a>
-        </div>
-      </footer>
-    </main>
-  );
+  return <main id="top" className="magazine">
+    <a href="#cover" className="mag-skip">Skip to content</a><Masthead/>
+    <section id="cover" className="mag-shell mag-cover" aria-labelledby="cover-title">
+      <div className="mag-edition-line"><span>THE INTELLIGENCE EDIT</span><span>INDEPENDENT PORTFOLIO</span><span>VOL. 01 / 2026</span></div>
+      <h1 id="cover-title" className="mag-masttitle">Mohammed Tariq</h1>
+      <div className="mag-cover-image"><Art slug="cover" alt="An abstract sculptural ribbon of flowing computation and intelligence" priority/>
+        <div className="mag-cover-text"><span className="mag-kicker">AI SOLUTIONS DEVELOPER</span><h2>Intelligence<br/><em>in motion.</em></h2><p>Where artificial intelligence, data and engineering become purposeful solutions.</p><a href="#projects" className="mag-link mag-link-main">Explore the work <span aria-hidden="true">↘</span></a></div>
+        <div className="mag-cover-mark" aria-hidden="true"><span>01</span><span>THE ART OF<br/>BUILDING AI</span></div>
+      </div>
+      <div className="mag-cover-deck"><p>AI agents · RAG · Automation · Machine learning · Data analytics</p><a href={resume} download>Download CV <span aria-hidden="true">↓</span></a></div>
+    </section>
+    <section className="mag-shell mag-contents" aria-labelledby="contents-title"><Folio number="01" section="Contents" right="FIVE STORIES / ONE PRACTICE"/>
+      <div className="mag-contents-grid"><div><h2 id="contents-title" className="mag-title">Inside<br/><em>this edition.</em></h2><p className="mag-description">Five projects exploring the intersection of intelligent systems and real-world problems.</p></div>
+        <ol>{orderedProjects.map((p,i)=><li key={p.slug}><Link href={`/projects/${p.slug}/`}><span className="mag-num">{String(i+1).padStart(2,"0")}</span><span>{p.title}<small>{p.category}</small></span><span aria-hidden="true">↗</span></Link></li>)}</ol>
+      </div>
+    </section>
+    <section id="projects" className="mag-shell mag-section"><Folio number="02" section="Selected work" right="CASE STUDIES / 2025–2026"/>
+      <div className="mag-section-heading"><h2 className="mag-title">The work.</h2><p className="mag-description">An editorial collection of applied AI and software projects, grounded in documented methods, results and limitations.</p></div>
+      <div className="mag-stories">{orderedProjects.map((p,i)=><ProjectStory key={p.slug} project={p} index={i}/>)}</div>
+    </section>
+    <section id="expertise" className="mag-shell mag-section"><Folio number="03" section="Expertise" right="THE PRACTICE"/>
+      <div className="mag-practice-grid"><div className="mag-practice-art"><Art slug="practice" alt="A conceptual composition of six interconnected computational disciplines"/><div><span className="mag-kicker">A MULTIDISCIPLINARY PRACTICE</span><h2 className="mag-title">Built to<br/><em>think.</em></h2></div></div>
+        <div className="mag-expertise-list">{expertise.map(([title,desc],i)=><article key={title}><span className="mag-num">{String(i+1).padStart(2,"0")}</span><div><h3>{title}</h3><p>{desc}</p></div></article>)}</div>
+      </div>
+    </section>
+    <section id="about" className="mag-shell mag-section"><Folio number="04" section="Profile" right="A NOTE FROM THE DEVELOPER"/>
+      <div className="mag-profile"><div><p className="mag-kicker">MOHAMMED TARIQ</p><h2 className="mag-title">Curiosity.<br/>Precision.<br/><em>Purpose.</em></h2><p className="mag-profile-byline">AI Solutions Developer & Data Analytics</p></div><div className="mag-essay"><p className="mag-standfirst">I start with the problem, not the model.</p><p>My work brings together AI agents, retrieval-augmented generation, machine learning, intelligent automation and data analytics to build practical systems.</p><p>I care about how systems behave beyond a demonstration: how they retrieve evidence, use tools, manage uncertainty, respect permissions and produce measurable outcomes. I approach development as a process of research, design, implementation and evaluation.</p><a className="mag-link mag-link-main" href={resume} target="_blank" rel="noopener noreferrer">Read my CV ↗</a></div></div>
+      <div id="background" className="mag-credentials"><div><span className="mag-kicker">EDUCATION</span><h3>B.Sc. in Mechatronics Engineering</h3><p>University of Science and Technology, Aden · 2026</p><span className="mag-kicker mag-experience">EXPERIENCE</span><h3>AI Model Evaluation & Training</h3><p>Project-based prompt engineering, LLM output evaluation, technical verification and logic auditing.</p></div><div><span className="mag-kicker">SELECTED CERTIFICATIONS</span><ul>{certificates.map(c=><li key={c}>{c}</li>)}</ul></div></div>
+    </section>
+    <section id="contact" className="mag-shell mag-section mag-contact"><Folio number="05" section="Correspondence" right="OPEN TO OPPORTUNITIES"/>
+      <div className="mag-contact-grid"><h2 className="mag-title">The next<br/><em>chapter.</em></h2><div><p className="mag-description">Open to AI solutions development, data analytics, intelligent automation and meaningful technical collaborations.</p><a className="mag-email" href={email}>x.mohamedtariq@gmail.com <span aria-hidden="true">↗</span></a><div className="mag-links"><a className="mag-link" href={resume} target="_blank" rel="noopener noreferrer">View CV ↗</a><a className="mag-link" href={resume} download>Download PDF ↓</a></div></div></div><Socials/>
+    </section><Footer/>
+  </main>;
 }
