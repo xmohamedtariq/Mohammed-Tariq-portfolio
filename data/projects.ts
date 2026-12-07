@@ -52,7 +52,7 @@ export const projects: Project[] = [
       },
       {
         value: "100%",
-        label: "Test Coverage",
+        label: "Test Pass Rate",
       },
       {
         value: "7",
@@ -63,7 +63,7 @@ export const projects: Project[] = [
     github: "https://github.com/xmohamedtariq/AquaMindAI-Agent",
 
     live:
-      "https://aquamindai-agent-mohammed-tariq1.vercel.app/",
+      "https://aquamindai-agent.onrender.com/",
 
     featured: true,
 
@@ -102,7 +102,7 @@ export const projects: Project[] = [
 
     results: [
       "572 automated tests passed",
-      "100% test coverage in final verification",
+      "100% pass rate across 572 automated tests",
       "Verified seven-turn / seven-tool-call agent execution",
       "Persistent memory verified across runtime restart",
       "MCP client/server integration verified",

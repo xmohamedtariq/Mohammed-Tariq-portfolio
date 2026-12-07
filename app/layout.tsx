@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import "./globals.css";
+import "./editorial.css";
 
 const siteUrl = "https://mohammed-tariq-portfolio.netlify.app";
 

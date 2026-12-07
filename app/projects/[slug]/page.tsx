@@ -75,7 +75,7 @@ export default async function ProjectPage({
   }
 
   return (
-    <main className="min-h-screen bg-[#080b12] text-white">
+    <main className="ed-case min-h-screen bg-[#080b12] text-white">
 
       {/* Navigation */}
       <header className="border-b border-white/5 bg-[#080b12]">
