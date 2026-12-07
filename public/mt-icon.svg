@@ -1,10 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" rx="15" fill="#080b12"/>
-  <rect x="3" y="3" width="58" height="58" rx="12" fill="none" stroke="#22d3ee" stroke-width="2"/>
-  <text x="32" y="40"
-        text-anchor="middle"
-        font-family="Arial, Helvetica, sans-serif"
-        font-size="25"
-        font-weight="700"
-        fill="#ffffff">MT</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="MT"><g fill="#f8f7f4" transform="translate(2.8723 37.2758) scale(0.036685 -0.036685)"><path transform="translate(0 0)" d="M848 31H755V658H848V689H657L447 169L263 689H66V658H122C140 658 150 650 152 635V117C152 82 143 56 124 40C117 34 95 31 58 31V0H278V31C239 31 217 34 210 41C193 58 185 83 185 117V617L406 10L421 11L663 620V31H570V0H848Z"/><path transform="translate(886 0)" d="M642 689H40L38 486H67C73 545 89 588 114 613C139 638 185 653 250 656L295 658V31H202V0H480V31H386V658L432 656C497 653 543 638 569 611C595 584 610 543 614 486H644Z"/></g><path d="M37 48h20" stroke="#22d3ee" stroke-width="2.5"/></svg>

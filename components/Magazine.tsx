@@ -16,7 +16,7 @@ const descriptions: Record<string,string> = {
   "house-price-prediction-aden": "Predictive analytics for the built environment.",
   "yemen-opportunities-portal": "Making opportunities accessible, online and offline.",
 };
-const nav = [{label:"Projects",href:"#projects"},{label:"Expertise",href:"#expertise"},{label:"About",href:"#about"},{label:"Background",href:"#background"},{label:"Contact",href:"#contact"}];
+const nav = [{label:"Work",href:"#projects"},{label:"Expertise",href:"#expertise"},{label:"About",href:"#about"},{label:"Background",href:"#background"},{label:"Contact",href:"#contact"}];
 export function Masthead({inner=false}:{inner?:boolean}) {
   return <header className="arch-header"><div className="arch-nav">
     <Link href="/" className="arch-logo" aria-label="Mohammed Tariq, home"><Image src="/mt-icon.svg" alt="" width={36} height={36}/><span>Mohammed<br/>Tariq</span></Link>

@@ -1,3 +1,4 @@
+import Image from "next/image";
 import type { ReactNode } from "react";
 import { Art, email, Footer, Masthead, orderedProjects, ProjectStory, resume, Socials } from "../components/Magazine";
 
@@ -27,8 +28,8 @@ function SectionIntro({number,title,children}:{number:string;title:string;childr
 export default function Home(){
  return <main id="top" className="arch-site"><a href="#home" className="arch-skip">Skip to content</a><Masthead/>
  <section id="home" className="arch-hero" aria-labelledby="hero-title">
-   <div className="arch-hero-image"><Art slug="ai-cover" alt="Conceptual AI processor surrounded by a luminous neural network and sculptural metallic forms" priority/></div>
-   <div className="arch-hero-copy"><p className="arch-kicker"><span/> AI SOLUTIONS DEVELOPER</p><h1 id="hero-title">MOHAMMED<br/>TARIQ</h1><p className="arch-hero-desc">Building intelligent systems<br className="arch-desktop-br"/> that solve real-world problems.</p><div className="arch-hero-actions"><a href="#projects" className="arch-button">Explore my work <span aria-hidden="true">→</span></a><a href={resume} download className="arch-text-link">Download CV ↓</a></div></div>
+   <div className="arch-hero-image" aria-hidden="true"><Art slug="ai-luxury-wave" alt="" priority/></div>
+   <div className="arch-hero-copy"><h1 id="hero-title">MOHAMMED<br/>TARIQ</h1><p className="arch-kicker">AI SOLUTIONS DEVELOPER</p><p className="arch-tagline">Intelligence, engineered.</p><p className="arch-hero-desc">I design and build AI solutions that turn complex data into real-world impact across people, business, and society.</p><div className="arch-hero-actions"><a href="#projects" className="arch-button">Explore my work <span aria-hidden="true">→</span></a><a href={resume} download className="arch-text-link">Download CV ↓</a></div></div>
    <nav className="arch-hero-index" aria-label="Section index">{[["01","projects"],["02","expertise"],["03","about"],["04","contact"],["05","background"]].map(([n,s])=><a key={s} href={`#${s}`} aria-label={s}>{n}</a>)}</nav>
  </section>
  <section id="projects" className="arch-work" aria-label="Selected work">
@@ -37,7 +38,7 @@ export default function Home(){
  </section>
  <section id="expertise" className="arch-expertise" aria-label="Expertise"><SectionIntro number="02" title="EXPERTISE"><p>Core technologies and specialized skills.</p></SectionIntro><div className="arch-skill-grid">{expertise.map(([name,description],i)=><article key={name}><SkillIcon index={i}/><h3>{name}</h3><p>{description}</p></article>)}</div></section>
  <div className="arch-info-grid">
-   <figure className="arch-profile-image"><Art slug="cover" alt="Architectural detail of curving concrete forms"/><figcaption>PRECISION / PURPOSE</figcaption></figure>
+   <figure className="arch-profile-image"><Image src="/architecture/mohammed-tariq-portrait.webp" alt="Portrait of Mohammed Tariq" width={1080} height={1080} unoptimized sizes="(max-width: 760px) 100vw, 24vw"/></figure>
    <section id="about" className="arch-about"><span className="arch-index">03.</span><h2>ABOUT</h2><p>I&apos;m Mohammed Tariq, an AI Solutions Developer focused on turning complex problems into intelligent and practical systems.</p><p>I combine agentic AI, retrieval, automation and data analytics with careful evaluation, reliability and thoughtful product design.</p><a href="#background" className="arch-text-link">Learn more →</a></section>
    <section id="contact" className="arch-contact"><span className="arch-index">04.</span><h2>CONTACT</h2><p>Let&apos;s build something meaningful.</p><a href={email} className="arch-button">Get in touch <span aria-hidden="true">→</span></a><a href={resume} target="_blank" rel="noopener noreferrer" className="arch-text-link">View resume ↗</a></section>
    <div className="arch-connect"><a href={email} className="arch-mail"><span aria-hidden="true">✉</span><span>x.mohamedtariq@gmail.com</span></a><p><span aria-hidden="true">⌖</span> Aden, Yemen</p><Socials/></div>
