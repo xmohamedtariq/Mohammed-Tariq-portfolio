@@ -4,5 +4,5 @@ body { margin:0; background:#080b12; color:#fff; font-family:Arial,Helvetica,san
 * { box-sizing:border-box; }
 a { color:inherit; text-decoration:none; -webkit-tap-highlight-color:transparent; }
 ::selection { background:#22d3ee; color:#080b12; }
-:focus-visible { outline:2px solid #22d3ee; outline-offset:5px; }
+:focus-visible { outline:2px solid #22d3ee; outline-offset:4px; }
 @media(prefers-reduced-motion:reduce) { html {scroll-behavior:auto} *,*::before,*::after { animation-duration:.01ms!important; transition-duration:.01ms!important; scroll-behavior:auto!important; } }
