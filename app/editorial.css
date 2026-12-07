@@ -23,3 +23,7 @@
 /* Prevent aspect-ratio minimum sizing from expanding project columns. */
 .arch-project-link{width:100%;min-width:0}
 @media(min-width:761px) and (max-width:1090px){.arch-project-link{aspect-ratio:auto;height:225px}.arch-project:nth-child(-n+2) .arch-project-link{aspect-ratio:auto;height:245px}.arch-background .arch-section-intro h2{font-size:clamp(19px,2.3vw,25px)}}
+
+/* AI cover: preserve the existing grid, type, logo and palette. */
+.arch-hero-image img{object-position:75% center}
+@media(max-width:760px){.arch-hero-image{inset:0}.arch-hero-image img{object-position:82% center}}

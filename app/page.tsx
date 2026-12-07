@@ -27,7 +27,7 @@ function SectionIntro({number,title,children}:{number:string;title:string;childr
 export default function Home(){
  return <main id="top" className="arch-site"><a href="#home" className="arch-skip">Skip to content</a><Masthead/>
  <section id="home" className="arch-hero" aria-labelledby="hero-title">
-   <div className="arch-hero-image"><Art slug="cover" alt="Sculptural concrete architecture, a conceptual image of precision and engineering" priority/></div>
+   <div className="arch-hero-image"><Art slug="ai-cover" alt="Conceptual AI processor surrounded by a luminous neural network and sculptural metallic forms" priority/></div>
    <div className="arch-hero-copy"><p className="arch-kicker"><span/> AI SOLUTIONS DEVELOPER</p><h1 id="hero-title">MOHAMMED<br/>TARIQ</h1><p className="arch-hero-desc">Building intelligent systems<br className="arch-desktop-br"/> that solve real-world problems.</p><div className="arch-hero-actions"><a href="#projects" className="arch-button">Explore my work <span aria-hidden="true">→</span></a><a href={resume} download className="arch-text-link">Download CV ↓</a></div></div>
    <nav className="arch-hero-index" aria-label="Section index">{[["01","projects"],["02","expertise"],["03","about"],["04","contact"],["05","background"]].map(([n,s])=><a key={s} href={`#${s}`} aria-label={s}>{n}</a>)}</nav>
  </section>
