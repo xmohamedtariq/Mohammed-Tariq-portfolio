@@ -1,13 +1,15 @@
 import Image from "next/image";
 import Link from "next/link";
 import { FaGithub, FaLinkedinIn, FaYoutube } from "react-icons/fa";
-import { SiKaggle, SiX } from "react-icons/si";
+import { SiKaggle, SiOrcid, SiX } from "react-icons/si";
+import { orcidId, orcidUrl } from "../data/trace";
 
 export const resume = "/Mohammed-Tariq-Resume.pdf";
 export const emailAddress = "x.mohamedtariq@gmail.com";
 export const profileLinks = [
   { name: "LinkedIn", href: "https://www.linkedin.com/in/mohammed-tariq-3a1a0824a/", Icon: FaLinkedinIn },
   { name: "GitHub", href: "https://github.com/xmohamedtariq", Icon: FaGithub },
+  { name: `ORCID iD ${orcidId}`, href: orcidUrl, Icon: SiOrcid },
   { name: "Kaggle", href: "https://www.kaggle.com/xmohamedtariq", Icon: SiKaggle },
   { name: "X", href: "https://x.com/xmohamedtariq", Icon: SiX },
   { name: "YouTube", href: "https://www.youtube.com/@xmohamedtariq", Icon: FaYoutube },
