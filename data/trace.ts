@@ -1,3 +1,6 @@
+export const orcidId = "0009-0001-6465-1510";
+export const orcidUrl = `https://orcid.org/${orcidId}`;
+
 export const iftar = {
   video: "https://youtu.be/Vj87RX0wTr4",
   scenario: "https://iftar-balance.onrender.com/judge/",
