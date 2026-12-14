@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import { Portrait, resume, emailAddress, TraceFooter, TraceHeader, TraceSocials } from "../components/TraceFrame";
 import { TraceExplorer } from "../components/TraceExplorer";
@@ -101,6 +102,18 @@ export default function Home() {
             <h3>AI model evaluation &amp; training</h3>
             <p>Project-based LLM evaluation, prompt engineering, and technical verification.</p>
             <details><summary>Selected certifications</summary><ul>{certificates.map((item) => <li key={item}>{item}</li>)}</ul></details>
+            <div className="trace-recognition">
+              <h3>GitHub recognition</h3>
+              <ul>
+                <li>
+                  <a className="trace-text-link" href="https://github.com/xmohamedtariq?achievement=pull-shark&amp;tab=achievements">
+                    <Image src="/pull-shark.webp" alt="" width={32} height={32} />
+                    Pull Shark <span className="trace-arrow" aria-hidden="true" />
+                  </a>
+                </li>
+                <li><a className="trace-text-link" href="https://github.com/xmohamedtariq">Developer Program Member <span className="trace-arrow" aria-hidden="true" /></a></li>
+              </ul>
+            </div>
             <a className="trace-text-link" href={resume} download>Download CV <span aria-hidden="true">↓</span></a>
           </div>
         </section>

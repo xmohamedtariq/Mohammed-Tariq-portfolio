@@ -1,4 +1,5 @@
 import type { Metadata, Viewport } from "next";
+import { orcidUrl } from "../data/trace";
 import "./globals.css";
 import "@fontsource/archivo-black/latin-400.css";
 import "@fontsource-variable/instrument-sans";
@@ -113,6 +114,7 @@ const personSchema = {
   jobTitle: "AI Solutions Developer",
   email: "mailto:x.mohamedtariq@gmail.com",
   sameAs: [
+    orcidUrl,
     "https://x.com/xmohamedtariq",
     "https://www.youtube.com/@xmohamedtariq",
     "https://github.com/xmohamedtariq",
