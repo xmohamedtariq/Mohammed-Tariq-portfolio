@@ -31,14 +31,19 @@ function targetFor(pathname) {
 if (!existsSync(join(out, 'index.html'))) throw new Error('out/index.html missing. Run npm run build first.');
 const home = htmlAt(join(out,'index.html'));
 for (const id of ['home','expertise','projects','about','background','contact']) need(home.includes(`id="${id}"`), `Homepage missing section: ${id}`);
-for (const slug of ['aquamind-ai','yemen-opportunity-navigator','madinah-crowd-prediction','house-price-prediction-aden','yemen-opportunities-portal']) {
+const originalProjects = ['aquamind-ai','yemen-opportunity-navigator','madinah-crowd-prediction','house-price-prediction-aden','yemen-opportunities-portal'];
+for (const slug of [...originalProjects, 'iftarbalance']) {
   need(existsSync(join(out,'projects',slug,'index.html')), `Missing case-study export: ${slug}`);
-  need(existsSync(join(out,'architecture',slug+'.webp')), `Missing original project image: ${slug}`);
+  if (originalProjects.includes(slug)) need(existsSync(join(out,'architecture',slug+'.webp')), `Missing original project image: ${slug}`);
 }
 for (const image of ['cover','closeup','city','studio']) need(existsSync(join(out,'editorial',image+'.webp')), `Missing portrait: ${image}`);
 for (const asset of ['mt-icon.svg','Mohammed-Tariq-Resume.pdf']) need(existsSync(join(out,asset)), `Missing original asset: ${asset}`);
-need((home.match(/class="ed-discipline"/g)||[]).length===6,'Expected six skill controls.');
-need((home.match(/class="ed-project(?:\s+ed-project-reversed)?\s*"/g)||[]).length===5,'Expected five editorial project spreads.');
+need(home.includes('class="trace-capabilities"'),'Expected capabilities in the static export.');
+need((home.match(/class="trace-index-name"/g)||[]).length===6,'Expected six project index entries.');
+need((home.match(/aria-controls="trace-current-route"/g)||[]).length===3,'Expected three project trace controls.');
+for (const link of ['https://x.com/xmohamedtariq', 'https://www.youtube.com/@xmohamedtariq']) {
+  need(home.includes(`href="${link}"`), `Missing social profile: ${link}`);
+}
 let checked=0, external=0;
 for (const file of walk(out).filter(p=>p.endsWith('.html'))) {
   const html = htmlAt(file);
@@ -61,4 +66,4 @@ for (const file of walk(out).filter(p=>p.endsWith('.html'))) {
   }
 }
 if (errors.length) { console.error(errors.map(e=>'FAIL: '+e).join('\n')); process.exitCode=1; }
-else console.log(`PASS: six chapters, five case studies, original logo and CV, four portraits, ${checked} local link/asset references. ${external} external references preserved; remote availability not tested.`);
+else console.log(`PASS: six homepage sections, six case studies, original logo and CV, four portraits, ${checked} local link/asset references. ${external} external references preserved; remote availability not tested.`);

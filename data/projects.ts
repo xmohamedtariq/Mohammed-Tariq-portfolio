@@ -458,6 +458,40 @@ export const projects: Project[] = [
       "Bilingual interfaces require structural RTL considerations rather than simple text translation.",
     ],
   },
+  {
+    slug: "iftarbalance",
+    number: "06",
+    title: "IftarBalance",
+    category: "Decision Support & Logistics",
+    year: "2026",
+    summary: "A bilingual tool for coordinating surplus iftar meals, reallocating deliveries after cancellations, and recording verified handovers before Maghrib.",
+    tags: ["Constraint Optimization", "Geospatial Planning", "Bilingual UX", "Operational Analytics"],
+    metrics: [
+      { value: "125", label: "Meals requested in the demo" },
+      { value: "140", label: "Meals available in the demo" },
+      { value: "4", label: "Volunteer cancellation scenarios" },
+    ],
+    github: "https://github.com/xmohamedtariq/Iftar-Balance",
+    live: "https://iftar-balance.onrender.com/",
+    featured: true,
+    problem: "Food donors and recipients have different handover windows, capacity limits and deadlines. A volunteer cancellation can disrupt a feasible plan even when the total food supply exceeds demand.",
+    solution: "IftarBalance compares feasible assignments under those constraints and recalculates coverage when a volunteer drops out. The coordinator reviews the result, approves dispatch and records the handover separately.",
+    role: "I built the bilingual planning experience, the allocation and replanning workflow, and the public demonstration for the Ramadan Global Buildathon 2026 Social Good track.",
+    architecture: [
+      "Record offers, requirements, available volunteers and time windows.",
+      "Compare feasible assignments under capacity and delivery constraints.",
+      "Recalculate planned coverage after a cancellation and surface remaining gaps.",
+      "Approve dispatch and confirm handover as separate steps.",
+    ],
+    highlights: ["Arabic and English workspace", "Operational map and coverage view", "Public replay with four cancellation scenarios"],
+    results: [
+      "In the documented fictional example, the sequential reference plans 85 meals and IftarBalance plans all 125.",
+      "After volunteer A cancels, the plan covers 90 meals and leaves a shelter shortfall of 25.",
+      "After volunteer D cancels, the plan covers 110 meals and covers the shelter in full.",
+    ],
+    challenges: ["Keeping planned, dispatched and handed-over meals distinct.", "Showing which site still has a shortfall after the plan changes."],
+    lessons: ["Total coverage and the location of a shortfall both matter to a coordinator."],
+  },
 ];
 
 export function getProject(slug: string) {

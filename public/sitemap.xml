@@ -3,7 +3,7 @@
 
   <url>
     <loc>https://mohammed-tariq-portfolio.netlify.app/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>1.0</priority>
   </url>
 
@@ -35,6 +35,12 @@
     <loc>https://mohammed-tariq-portfolio.netlify.app/projects/yemen-opportunities-portal/</loc>
     <lastmod>2026-11-09</lastmod>
     <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://mohammed-tariq-portfolio.netlify.app/projects/iftarbalance/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.9</priority>
   </url>
 
 </urlset>

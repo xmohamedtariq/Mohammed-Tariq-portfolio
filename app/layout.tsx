@@ -1,7 +1,9 @@
 import type { Metadata, Viewport } from "next";
 import "./globals.css";
-import "./editorial.css";
-import "./editorial-v2.css";
+import "@fontsource/archivo-black/latin-400.css";
+import "@fontsource-variable/instrument-sans";
+import "@fontsource/ibm-plex-mono/latin-400.css";
+import "./trace.css";
 
 const siteUrl = "https://mohammed-tariq-portfolio.netlify.app";
 
@@ -111,6 +113,8 @@ const personSchema = {
   jobTitle: "AI Solutions Developer",
   email: "mailto:x.mohamedtariq@gmail.com",
   sameAs: [
+    "https://x.com/xmohamedtariq",
+    "https://www.youtube.com/@xmohamedtariq",
     "https://github.com/xmohamedtariq",
     "https://www.kaggle.com/xmohamedtariq",
     "https://www.linkedin.com/in/mohammed-tariq-3a1a0824a/",
