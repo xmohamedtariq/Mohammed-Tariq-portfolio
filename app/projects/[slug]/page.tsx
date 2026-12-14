@@ -55,8 +55,8 @@ export default async function ProjectPage({ params }: Props) {
         <article>
           <header className="trace-case-header">
             <Link className="trace-text-link" href="/#projects"><span aria-hidden="true">←</span> All projects</Link>
-            <p className="trace-label">{project.category} · {project.year}</p>
-            <h1>{project.title}<span>.</span></h1>
+            <p className="trace-label">{project.category} / {project.year}</p>
+            <h1>{project.title}</h1>
             <p>{project.summary}</p>
             <div className="trace-case-links">
               {project.live && <a className="trace-primary" href={project.live}>{isAqua ? "Try AquaMind AI" : isIftar ? "Open IftarBalance" : "Open demo"} <span className="trace-arrow" aria-hidden="true" /></a>}
@@ -71,7 +71,7 @@ export default async function ProjectPage({ params }: Props) {
           </dl>
           {isIftar && <figure className="trace-case-evidence">
             <Image src={iftar.image} alt="IftarBalance operations workspace showing meal distribution and site coverage" width={1920} height={1080} sizes="(max-width: 700px) 100vw, 84vw" />
-            <figcaption className="trace-caption">IftarBalance sample workspace · fictional data</figcaption>
+            <figcaption className="trace-caption">IftarBalance sample workspace / fictional data</figcaption>
           </figure>}
           <div className="trace-case-grid">
             <nav aria-label="Case study sections" className="trace-case-nav"><ol>
@@ -84,7 +84,7 @@ export default async function ProjectPage({ params }: Props) {
               </CaseSection>
               <CaseSection id="architecture" heading="Architecture">
                 <ol className="trace-case-steps">{project.architecture.map((step) => <li key={step}>{step}</li>)}</ol>
-                <p className="trace-label trace-tooling">{project.tags.join(" · ")}</p>
+                <p className="trace-label trace-tooling">{project.tags.join(" / ")}</p>
               </CaseSection>
               {isIftar && <CaseSection id="replay" heading="Replay a cancellation">
                 <IftarReplay />
@@ -93,7 +93,7 @@ export default async function ProjectPage({ params }: Props) {
               <CaseSection id="verification" heading="Evidence">
                 {isAqua && <figure className="trace-evidence">
                   <Image src={aqua.image} alt="Permeate flow in Train 1 stays near 37 cubic metres per hour, below its initial baseline near 45" width={594} height={304} />
-                  <figcaption className="trace-caption">Permeate-flow trend · AquaMind project materials</figcaption>
+                  <figcaption className="trace-caption">Permeate-flow trend / AquaMind project materials</figcaption>
                 </figure>}
                 <ul>{project.results.map((item) => <li key={item}>{item}</li>)}</ul>
                 <a className="trace-text-link" href={isIftar ? iftar.evidence : project.github}>Project documentation <span className="trace-arrow" aria-hidden="true" /></a>

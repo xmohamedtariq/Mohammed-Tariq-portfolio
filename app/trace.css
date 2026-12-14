@@ -33,8 +33,6 @@
 .trace-nav a { position: relative; display: flex; align-items: center; gap: 9px; min-height: 44px; padding-inline: clamp(10px, 2.2vw, 33px); font-size: .91rem; font-weight: 650; }
 .trace-nav a:first-child { padding-left: 0; }
 .trace-nav a:last-child { padding-right: 0; }
-.trace-nav a span { display: inline-block; border: 1px solid var(--muted); width: 6px; height: 6px; transform: rotate(45deg); transition: background-color 180ms, border-color 180ms; }
-.trace-nav a:is(:hover, :focus-visible) span { border-color: var(--cyan); background: var(--cyan); }
 .trace-cv { justify-self: end; display: inline-flex; align-items: center; gap: 14px; min-height: 44px; font: .79rem var(--mono); }
 .trace-cv span, .trace-text-link span { color: var(--cyan); }
 .trace-arrow {
@@ -101,7 +99,6 @@
   text-transform: uppercase;
 }
 .trace-hero h1 > span { display: block; }
-.trace-name-period { color: var(--cyan); padding-left: .055em; }
 .trace-hero-intro { grid-row: 3; padding: 25px 0 16px; }
 .trace-hero-intro > p { color: var(--muted); max-width: 32ch; font-size: clamp(1rem, 1.48vw, 1.25rem); margin-bottom: 20px; }
 .trace-primary { display: inline-flex; gap: clamp(15px, 3vw, 44px); align-items: center; justify-content: space-between; min-height: 48px; padding: 10px 16px; background: var(--cyan); color: var(--ink); border: 1px solid var(--cyan); font-size: .92rem; font-weight: 750; transition: background-color 180ms, color 180ms; }
@@ -129,11 +126,6 @@
 .trace-background h2,
 .trace-contact h2,
 .trace-missing h1 { font: 400 clamp(2.6rem, 6.5vw, 6.9rem)/.94 var(--display); letter-spacing: -.075em; }
-.trace-section-head h2 > span,
-.trace-about h2 > span,
-.trace-background h2 > span,
-.trace-missing h1 > span,
-.trace-case-header h1 > span { color: var(--cyan); }
 .trace-section-head > p { max-width: 25ch; color: var(--muted); }
 .trace-explorer { display: grid; grid-template-columns: minmax(190px, .85fr) minmax(0, 3fr); border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); }
 .trace-route-picker { border-right: 1px solid var(--rule); }
@@ -142,9 +134,7 @@
 .trace-route-picker button[aria-pressed="true"] { border-left-color: var(--cyan); }
 .trace-route-picker button:focus-visible, .trace-stations button:focus-visible { outline-offset: -3px; }
 .trace-route-cue { display: inline-flex; align-items: center; gap: 10px; color: var(--muted); font: .69rem var(--mono); text-transform: uppercase; }
-.trace-route-cue i { width: 7px; height: 7px; border: 1px solid var(--muted); transform: rotate(45deg); }
 .trace-route-picker button[aria-pressed="true"] .trace-route-cue { color: var(--cyan); }
-.trace-route-picker button[aria-pressed="true"] i { border-color: var(--cyan); background: var(--cyan); }
 .trace-current-route { padding: clamp(20px, 3.2vw, 47px); min-width: 0; }
 .trace-route-heading { display: flex; align-items: flex-start; justify-content: space-between; gap: 16px; }
 .trace-route-heading .trace-label, .trace-case-header .trace-label { color: var(--cyan); }
@@ -160,9 +150,9 @@
 .trace-station-track::before, .trace-station-track::after { content: ""; position: absolute; inset: 9px 0 auto; height: 1px; background: var(--rule); z-index: -1; }
 .trace-station-track::after { background: var(--cyan); transform: scaleX(0); transform-origin: left; transition: transform 270ms ease-out; }
 .trace-stations li:last-child .trace-station-track { width: 9px; }
-.trace-station-track i { width: 9px; height: 9px; margin-left: 3px; border: 1px solid var(--muted); background: var(--ink); transform: rotate(45deg); }
+.trace-station-track i { width: 1px; height: 11px; margin-left: 7px; background: var(--muted); }
 .trace-station-track[data-reached="true"]::after { transform: scaleX(1); }
-.trace-station-track[data-reached="true"] i { border-color: var(--cyan); }
+.trace-station-track[data-reached="true"] i { background: var(--cyan); }
 .trace-stations button[aria-pressed="true"] i { background: var(--cyan); }
 .trace-station-detail { display: grid; grid-template-columns: minmax(0, 1fr); gap: 24px; min-height: 182px; border-top: 1px solid var(--rule); padding-top: 22px; }
 .trace-station-detail:has(> :nth-child(2)) { grid-template-columns: .95fr 1.15fr; }
@@ -186,7 +176,6 @@
 
 .trace-index { background: var(--paper); color: var(--ink); padding-block: clamp(57px, 8.5vw, 123px); }
 .trace-index h2 { margin-bottom: clamp(27px, 4.8vw, 64px); }
-.trace-index h2 span { color: var(--ink); text-decoration: underline var(--cyan) 5px; text-underline-offset: 6px; }
 .trace-index ol { list-style: none; border-top: 1px solid #a4a8ad; }
 .trace-index li { border-bottom: 1px solid #a4a8ad; }
 .trace-index li a { display: grid; grid-template-columns: 48px minmax(0, 1.7fr) minmax(0, .9fr) 32px; align-items: center; gap: 15px; padding: clamp(15px, 2vw, 25px) 10px; transition: background-color 170ms; }
@@ -218,7 +207,6 @@
 .trace-contact { color: var(--ink); background: var(--cyan); }
 .trace-contact-inner { display: grid; grid-template-columns: 1fr minmax(150px, .38fr); gap: 30px; align-items: center; padding-block: clamp(56px, 9vw, 125px); }
 .trace-contact h2 { margin: 11px 0 20px; }
-.trace-contact h2 span { color: var(--ink); }
 .trace-email { display: inline-flex; flex-wrap: wrap; gap: 7px; align-items: center; min-height: 44px; font-size: clamp(.91rem, 2.5vw, 1.8rem); font-weight: 750; text-decoration: underline; text-underline-offset: 6px; margin-top: 10px; overflow-wrap: anywhere; }
 .trace-contact a:focus-visible { outline-color: var(--ink); }
 .trace-socials { list-style: none; border-top: 1px solid #177580; }
@@ -303,6 +291,7 @@
   .trace-stations button { display: grid; grid-template-columns: 18px 1fr; align-items: center; gap: 10px; padding: 0; min-height: 45px; }
   .trace-station-track, .trace-stations li:last-child .trace-station-track { width: 18px; height: 100%; align-items: center; }
   .trace-station-track::before, .trace-station-track::after { inset: 0 auto 0 7px; width: 1px; height: auto; }
+  .trace-station-track i { width: 11px; height: 1px; margin-left: 2px; }
   .trace-station-track::after { transform: scaleY(0); transform-origin: top; }
   .trace-station-track[data-reached="true"]::after { transform: scaleY(1); }
   .trace-stations li:first-child .trace-station-track::before, .trace-stations li:first-child .trace-station-track::after { top: 50%; }

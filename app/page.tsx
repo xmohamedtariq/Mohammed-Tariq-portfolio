@@ -33,7 +33,7 @@ export default function Home() {
               <Portrait file="cover" alt="Mohammed Tariq in a dark jacket and glasses, seated in a studio" hero />
             </div>
             <p className="trace-label trace-hero-role"><span aria-hidden="true" />AI Solutions Developer</p>
-            <h1 id="hero-title"><span>Mohammed</span><span>Tariq<span className="trace-name-period">.</span></span></h1>
+            <h1 id="hero-title"><span>Mohammed</span><span>Tariq</span></h1>
             <div className="trace-hero-intro">
               <p>I build AI agents, retrieval systems, and automation that give people evidence they can act on.</p>
               <a href="#projects" className="trace-primary">Explore the project traces <span aria-hidden="true">↓</span></a>
@@ -51,7 +51,7 @@ export default function Home() {
 
         <section className="trace-work trace-wrap" id="projects" aria-labelledby="work-title">
           <div className="trace-section-head">
-            <h2 id="work-title">Follow the<br />evidence<span>.</span></h2>
+            <h2 id="work-title">Follow the<br />evidence</h2>
             <p>Choose a project, then follow its decisions from input to result.</p>
           </div>
           <TraceExplorer />
@@ -59,7 +59,7 @@ export default function Home() {
 
         <section className="trace-index" aria-labelledby="index-title">
           <div className="trace-wrap">
-            <h2 id="index-title">Project index<span>.</span></h2>
+            <h2 id="index-title">Project index</h2>
             <ol>
               {orderedTraceProjects.map((project, index) => (
                 <li key={project.slug}>
@@ -81,7 +81,7 @@ export default function Home() {
             <figure><Portrait file="city" alt="Mohammed Tariq walking along a city street in a long coat" /></figure>
           </div>
           <div className="trace-about-copy">
-            <h2 id="about-title">About me<span>.</span></h2>
+            <h2 id="about-title">About me</h2>
             <p>I’m Mohammed Tariq, an AI Solutions Developer based in Aden, Yemen. My background in mechatronics shapes how I build software: I pay attention to the input, the behavior under changing conditions, and what someone needs to verify the output.</p>
             <div id="expertise">
               <h3>What I build</h3>
@@ -95,9 +95,9 @@ export default function Home() {
         <section className="trace-background trace-wrap" id="background" aria-labelledby="background-title">
           <Portrait file="studio" alt="Mohammed Tariq seated in a blazer against a studio wall" />
           <div>
-            <h2 id="background-title">Background<span>.</span></h2>
-            <h3>B.Sc. in Mechatronics Engineering</h3>
-            <p>University of Science and Technology · Aden</p>
+            <h2 id="background-title">Background</h2>
+            <h3>Bachelor’s degree in Mechatronics Engineering</h3>
+            <p>University of Science and Technology / Aden</p>
             <h3>AI model evaluation &amp; training</h3>
             <p>Project-based LLM evaluation, prompt engineering, and technical verification.</p>
             <details><summary>Selected certifications</summary><ul>{certificates.map((item) => <li key={item}>{item}</li>)}</ul></details>
@@ -109,7 +109,7 @@ export default function Home() {
           <div className="trace-wrap trace-contact-inner">
             <div>
               <p className="trace-label">Contact</p>
-              <h2 id="contact-title">Let’s talk<span>.</span></h2>
+              <h2 id="contact-title">Let’s talk</h2>
               <p>For AI product development, consulting, and technical collaborations.</p>
               <a className="trace-email" href={`mailto:${emailAddress}`}>{emailAddress} <span className="trace-arrow" aria-hidden="true" /></a>
             </div>

@@ -22,9 +22,9 @@ export function TraceHeader() {
           <Image src="/mt-icon.svg" width={44} height={44} alt="" />
         </Link>
         <nav aria-label="Main navigation" className="trace-nav">
-          <Link href="/#projects"><span aria-hidden="true" />Work</Link>
-          <Link href="/#about"><span aria-hidden="true" />About</Link>
-          <Link href="/#contact"><span aria-hidden="true" />Contact</Link>
+          <Link href="/#projects">Work</Link>
+          <Link href="/#about">About</Link>
+          <Link href="/#contact">Contact</Link>
         </nav>
         <a className="trace-cv" href={resume} download>CV <span className="trace-arrow" aria-hidden="true" /></a>
       </div>

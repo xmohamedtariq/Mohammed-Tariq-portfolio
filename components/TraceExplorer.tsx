@@ -10,7 +10,7 @@ const routes = [
   {
     id: "aquamind-ai",
     name: "AquaMind AI",
-    field: "Industrial AI · Reverse osmosis",
+    field: "Industrial AI / Reverse osmosis",
     cue: "Investigate",
     intro: "Follow an operational signal from plant data to an engineering review.",
     stations: [
@@ -21,19 +21,19 @@ const routes = [
       },
       {
         name: "Context",
-        title: "Ground the investigation in engineering context.",
+        title: "Ground the investigation in engineering context",
         description: "AquaMind combines approved engineering tools with knowledge retrieved through MCP. The agent uses that context to evaluate plausible causes.",
         link: { label: "View the architecture", href: aqua.showcase },
       },
       {
         name: "Review",
-        title: "Give the engineer a hypothesis to verify.",
+        title: "Give the engineer a hypothesis to verify",
         description: "The result presents a diagnostic hypothesis and follow-up checks for an engineer to review.",
         link: { label: "Read the case study", href: "/projects/aquamind-ai/#architecture" },
       },
       {
         name: "Verification",
-        title: "572 of 572 automated tests passed.",
+        title: "572 of 572 automated tests passed",
         description: "The documented test run verifies the agent’s software behavior. The case study also records a seven-turn execution with seven tool calls.",
         link: { label: "See the documented results", href: aqua.evidence },
       },
@@ -42,24 +42,24 @@ const routes = [
   {
     id: "iftarbalance",
     name: "IftarBalance",
-    field: "Social good · Delivery planning",
+    field: "Social good / Delivery planning",
     cue: "Replan",
     intro: "Follow a dinner delivery plan through a cancellation and a confirmed handover.",
     stations: [
       {
         name: "Demand",
-        title: "Three sites need 125 meals before Maghrib.",
+        title: "Three sites need 125 meals before Maghrib",
         description: "The documented example starts with 140 meals from three providers and four volunteers. Each feasible trip must fit delivery and handling windows.",
         link: { label: "See the original scenario", href: iftar.evidence },
       },
       {
         name: "Replan",
-        title: "One volunteer cancels.",
+        title: "One volunteer cancels",
         description: "Choose who cancels to replay the documented allocation and see how the shortfall changes.",
       },
       {
         name: "Handover",
-        title: "Record what reached the recipient.",
+        title: "Record what reached the recipient",
         description: "In the Volunteer A demo, dispatch puts the first 30 meals in transit. The delivery is counted when the coordinator records the handover.",
         link: { label: "Watch the handover", href: `${iftar.video}?t=110` },
       },
@@ -68,7 +68,7 @@ const routes = [
   {
     id: "yemen-opportunity-navigator",
     name: "Yemen Opportunity Navigator",
-    field: "Multilingual RAG · Education access",
+    field: "Multilingual RAG / Education access",
     cue: "Retrieve",
     intro: "Follow a question through retrieval to the source that supports the answer.",
     stations: [
@@ -80,13 +80,13 @@ const routes = [
       },
       {
         name: "Retrieval",
-        title: "Find the passage that answers the question.",
+        title: "Find the passage that answers the question",
         description: "The hybrid retrieval and reranking run placed the expected source passage first for Q02. Across the 30-question evaluation, every expected passage appeared in the top five.",
         link: { label: "Inspect the retrieval results", href: navigatorEvidence.ranking },
       },
       {
         name: "Citation",
-        title: "Usually between October and January.",
+        title: "Usually between October and January",
         description: "That is the application window described in the indexed European Commission source. Each programme publishes its own details.",
         link: { label: "Open the European Commission source", href: navigatorEvidence.source },
       },
@@ -111,7 +111,7 @@ export function TraceExplorer() {
       <div className="trace-route-picker" role="group" aria-label="Choose a project trace">
         {routes.map((item, index) => (
           <button key={item.id} type="button" aria-pressed={index === routeIndex} aria-controls="trace-current-route" onClick={() => selectRoute(index)}>
-            <span className="trace-route-cue"><i aria-hidden="true" />{item.cue}</span>
+            <span className="trace-route-cue">{item.cue}</span>
             <span>{item.name}</span>
           </button>
         ))}
@@ -139,7 +139,7 @@ export function TraceExplorer() {
           {route.id === "aquamind-ai" && stationIndex === 0 && (
             <figure className="trace-evidence">
               <Image src={aqua.image} alt="Permeate flow in Train 1 stays near 37 cubic metres per hour, below its initial baseline near 45" width={594} height={304} />
-              <figcaption className="trace-caption">Permeate-flow trend · AquaMind project materials</figcaption>
+              <figcaption className="trace-caption">Permeate-flow trend / AquaMind project materials</figcaption>
             </figure>
           )}
           {route.id === "iftarbalance" && stationIndex === 1 && <IftarReplay />}
