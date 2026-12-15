@@ -667,9 +667,10 @@ https://mohammed-tariq-portfolio.netlify.app/
 git clone https://github.com/xmohamedtariq/Mohammed-Tariq-portfolio.git
 
 cd Mohammed-Tariq-portfolio
-
-npm install
+npm ci
 ```
+
+`npm ci` installs the dependency versions committed in `package-lock.json`. On Windows PowerShell, use `npm.cmd ci` and `npm.cmd run dev` if your execution policy blocks the `npm.ps1` shim.
 
 ### Development Server
 
