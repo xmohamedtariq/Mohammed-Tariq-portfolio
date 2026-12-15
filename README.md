@@ -52,6 +52,14 @@ I believe that effective AI solutions are built at the intersection of three pri
 
 ---
 
+## Recent Engineering Activity
+
+- [AquaMind AI first investigation walkthrough](https://github.com/xmohamedtariq/AquaMindAI-Agent#run-your-first-investigation) uses a synthetic reverse-osmosis scenario to demonstrate the evidence and recommendations produced by the agent.
+- In FastMCP Discussions, I shared practical approaches to [testing asynchronous clients with pytest](https://github.com/PrefectHQ/fastmcp/discussions/2937#discussioncomment-20426311) and [preserving workflow state between tool calls](https://github.com/PrefectHQ/fastmcp/discussions/2795#discussioncomment-20426313).
+- [GitHub recognition](https://github.com/xmohamedtariq?tab=achievements) includes Pull Shark ×2 (Bronze), Quickdraw, YOLO, and Developer Program membership.
+
+---
+
 ## Selected Work
 
 A curated collection of applied AI, machine learning, intelligent automation, and digital product projects.
