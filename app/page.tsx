@@ -1,4 +1,3 @@
-import Image from "next/image";
 import Link from "next/link";
 import { Portrait, resume, emailAddress, TraceFooter, TraceHeader, TraceSocials } from "../components/TraceFrame";
 import { TraceExplorer } from "../components/TraceExplorer";
@@ -21,6 +20,19 @@ const certificates = [
   "Elements of AI (2 ECTS)",
   "Claude 101",
   "Gemini Certified Educator & Student",
+];
+
+const githubRecognition = [
+  { name: "Pull Shark ×2 (Bronze)", href: "https://github.com/xmohamedtariq?tab=achievements&achievement=pull-shark" },
+  { name: "Quickdraw", href: "https://github.com/xmohamedtariq?tab=achievements&achievement=quickdraw" },
+  { name: "YOLO", href: "https://github.com/xmohamedtariq?tab=achievements&achievement=yolo" },
+  { name: "Developer Program Member", href: "https://github.com/xmohamedtariq" },
+];
+
+const engineeringActivity = [
+  { name: "AquaMind: first investigation walkthrough", href: "https://github.com/xmohamedtariq/AquaMindAI-Agent#run-your-first-investigation" },
+  { name: "FastMCP: testing clients in pytest", href: "https://github.com/PrefectHQ/fastmcp/discussions/2937#discussioncomment-20426311" },
+  { name: "FastMCP: preserving workflow state", href: "https://github.com/PrefectHQ/fastmcp/discussions/2795#discussioncomment-20426313" },
 ];
 
 export default function Home() {
@@ -105,13 +117,21 @@ export default function Home() {
             <div className="trace-recognition">
               <h3>GitHub recognition</h3>
               <ul>
-                <li>
-                  <a className="trace-text-link" href="https://github.com/xmohamedtariq?achievement=pull-shark&amp;tab=achievements">
-                    <Image src="/pull-shark.webp" alt="" width={32} height={32} />
-                    Pull Shark <span className="trace-arrow" aria-hidden="true" />
-                  </a>
-                </li>
-                <li><a className="trace-text-link" href="https://github.com/xmohamedtariq">Developer Program Member <span className="trace-arrow" aria-hidden="true" /></a></li>
+                {githubRecognition.map(({ name, href }) => (
+                  <li key={name}>
+                    <a className="trace-text-link" href={href}>{name} <span className="trace-arrow" aria-hidden="true" /></a>
+                  </li>
+                ))}
+              </ul>
+            </div>
+            <div className="trace-recognition" id="engineering-activity">
+              <h3>Recent engineering activity</h3>
+              <ul>
+                {engineeringActivity.map(({ name, href }) => (
+                  <li key={name}>
+                    <a className="trace-text-link" href={href}>{name} <span className="trace-arrow" aria-hidden="true" /></a>
+                  </li>
+                ))}
               </ul>
             </div>
             <a className="trace-text-link" href={resume} download>Download CV <span aria-hidden="true">↓</span></a>
