@@ -29,12 +29,6 @@ const githubRecognition = [
   { name: "Developer Program Member", href: "https://github.com/xmohamedtariq" },
 ];
 
-const engineeringActivity = [
-  { name: "AquaMind: first investigation walkthrough", href: "https://github.com/xmohamedtariq/AquaMindAI-Agent#run-your-first-investigation" },
-  { name: "FastMCP: testing clients in pytest", href: "https://github.com/PrefectHQ/fastmcp/discussions/2937#discussioncomment-20426311" },
-  { name: "FastMCP: preserving workflow state", href: "https://github.com/PrefectHQ/fastmcp/discussions/2795#discussioncomment-20426313" },
-];
-
 export default function Home() {
   return (
     <div className="trace-site">
@@ -118,16 +112,6 @@ export default function Home() {
               <h3>GitHub recognition</h3>
               <ul>
                 {githubRecognition.map(({ name, href }) => (
-                  <li key={name}>
-                    <a className="trace-text-link" href={href}>{name} <span className="trace-arrow" aria-hidden="true" /></a>
-                  </li>
-                ))}
-              </ul>
-            </div>
-            <div className="trace-recognition" id="engineering-activity">
-              <h3>Recent engineering activity</h3>
-              <ul>
-                {engineeringActivity.map(({ name, href }) => (
                   <li key={name}>
                     <a className="trace-text-link" href={href}>{name} <span className="trace-arrow" aria-hidden="true" /></a>
                   </li>
